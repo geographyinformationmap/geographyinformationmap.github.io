@@ -48,17 +48,49 @@ main{display:grid;grid-template-columns:minmax(0,1fr) 420px;height:100vh;height:
 #days .c{color:var(--gold)}#days .zero{opacity:.62}#days .today{border-color:var(--gold)}
 #days button:not([aria-pressed=true]):hover{background:#15515a}#days [aria-pressed=true],#days [aria-pressed=true]:first-child{background:var(--ink);color:var(--sea)}#days [aria-pressed=true] small{color:var(--sea)}
 </style>
+<style>
+#map{position:relative}
+.jump .gold,#spcta button{background:var(--gold);color:var(--sea);border-color:var(--gold);font-weight:700}.jump .gold:hover,#spcta button:hover{background:#ffe0a3}
+#spcta{padding:0 20px 14px}#spcta button{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;min-height:52px;padding:8px 14px;background:none;color:var(--ink);border:2px solid var(--gold);border-radius:8px;text-align:left}#spcta button:hover{background:#15515a}#spcta small{color:var(--soft);font-weight:400}
+#spread{position:absolute;inset:0;z-index:5;background:var(--sea);display:flex;flex-direction:column}
+.sph{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;padding:12px 16px 4px;min-height:112px;align-content:start}
+.sph h2{margin:0;font-size:38px;font-variant-numeric:tabular-nums}.sph h2 i{white-space:nowrap;font:700 15px "IBM Plex Sans KR",sans-serif;color:var(--sea);background:var(--gold);border-radius:6px;padding:3px 8px;margin-left:10px;vertical-align:7px}.sph h2 i.h{background:var(--coral)}
+.sph p{margin:4px 0 0;grid-column:1/-1}.sph .who{font-size:18px;font-weight:700}.sph .sum{font-size:14px;color:var(--soft);margin:0}
+.spx{width:44px;height:44px;background:none;border:1px solid var(--edge);border-radius:8px;font-size:22px;line-height:1}
+#spm{flex:1;min-height:0;position:relative}#spsvg{position:absolute;inset:0;width:100%;height:100%;display:block}
+#spsvg .m{fill:var(--land);stroke:var(--line);stroke-width:.4}#spsvg .p{fill:none;stroke:var(--edge);stroke-width:1}
+#spsvg text{fill:var(--ink);font-size:13px;font-weight:700;paint-order:stroke;stroke:var(--sea);stroke-width:4px;stroke-linejoin:round}#spsvg .n{stroke:none;text-anchor:middle}#spsvg .t{font-weight:500;fill:var(--soft)}
+#spsvg .mk{cursor:pointer}#spsvg .mk:focus{outline:none}#spsvg .mk:focus-visible circle{stroke:var(--ink);stroke-width:3}
+.spn{animation:spi .5s cubic-bezier(.2,1.6,.4,1) backwards;transform-box:fill-box;transform-origin:center}.spr{fill:none;stroke-width:3;animation:spr 1.2s ease-out both;transform-box:fill-box;transform-origin:center}
+@keyframes spi{from{transform:scale(0)}}@keyframes spr{from{opacity:1;transform:scale(.6)}to{opacity:0;transform:scale(3)}}
+@media (prefers-reduced-motion:reduce){.spr{display:none}}
+.spb{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 12px;align-items:center;padding:8px 16px 10px;background:var(--panel);border-top:1px solid var(--rule)}
+#spp{min-width:92px;min-height:48px;border:0;border-radius:8px;background:var(--gold);color:var(--sea);font-weight:700}
+#spq{min-height:48px;padding:0 14px;border-radius:8px;background:none;border:1px solid var(--edge)}#spq[aria-pressed=true]{background:var(--ink);color:var(--sea);font-weight:700}
+#spi{width:100%;height:30px;margin:0;accent-color:var(--gold);cursor:pointer}
+.spd{position:relative;height:18px;font-size:13px;color:var(--soft);margin:0 8px}.spd span{position:absolute;transform:translateX(-50%);white-space:nowrap}.spd .f{color:var(--gold)}
+#spe{position:absolute;inset:0;overflow-y:auto;background:var(--sea);padding:4px 16px 24px}
+#spe h3{padding:16px 0 4px;font-size:18px;color:var(--ink)}#spe h3 b{color:var(--gold)}#spe .g{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:0 24px}#spe .q{padding:8px 0;border-bottom:1px solid var(--rule)}
+#spe .now .bar i{background:repeating-linear-gradient(120deg,var(--gold) 0 8px,#e0b25c 8px 16px)}#spe .bar{background:#123f47}#spe .bar u{background:var(--ink)}#spe .cap{margin:0 0 4px}
+#spe details{margin-top:16px;border-top:1px solid var(--rule)}#spe summary{min-height:48px;display:flex;align-items:center;cursor:pointer;color:var(--gold)}#spe ol{list-style:none;margin:0;padding:0}#spe li button{display:grid;grid-template-columns:2em 8.6em minmax(0,1fr) auto;gap:8px;width:100%;min-height:44px;align-items:center;background:none;border:0;border-bottom:1px solid var(--rule);text-align:left;padding:4px 0}#spe li button:hover{background:#12444c}#spe li small{color:var(--soft)}
+@media(max-width:900px){#spcta{padding:0 16px 12px}#spread{position:fixed;height:100vh;height:100dvh}.jump .gold{display:none}.sph{padding:10px 12px 2px;height:122px;overflow:hidden}.sph h2{font-size:24px;line-height:44px}.sph h2 i{font-size:13px;padding:2px 6px;margin-left:7px;vertical-align:3px}.sph p{margin-top:0}.sph .sum{font-size:13px;line-height:1.4}.sph .who{font-size:16px;line-height:1.3}.spb{padding:6px 12px 10px;gap:2px 10px}#spp{min-width:74px}#spe{padding:4px 12px 20px}#spe li button{grid-template-columns:1.6em 7.8em minmax(0,1fr) auto}}
+</style>
 <main>
 <section id="map" aria-label="전국 학생총회 지도">
 <div id="stage">
 <svg id="svg" role="group" aria-label="대한민국 지도. 모든 학교는 목록에서도 열 수 있습니다."></svg>
-<div class="jump"><button data-j="all">전국</button><button data-j="seoul">서울</button><button data-j="cap">수도권</button><button data-j="mid">충청</button><button data-j="west">호남</button><button data-j="east">영남</button></div>
+<div class="jump"><button class="gold" data-spread>▶ 확산 순서</button><button data-j="all">전국</button><button data-j="seoul">서울</button><button data-j="cap">수도권</button><button data-j="mid">충청</button><button data-j="west">호남</button><button data-j="east">영남</button></div>
 <details id="legend"><summary id="hint"></summary><ul id="key"></ul><p>원이 클수록 참석 인원이 많습니다. 숫자 원은 가까운 학교를 묶은 것으로, 누르면 확대됩니다. 작은 점은 확대하면 이름이 나타나는 학교입니다.</p></details>
 <div class="zoom"><button id="zin" aria-label="지도 확대">+</button><button id="zout" aria-label="지도 축소">−</button></div>
 <div id="empty" hidden><p>고른 조건에 맞는 학교가 없습니다.</p><button class="btn" data-reset>조건 모두 지우기</button></div>
 <div id="card" role="region" aria-label="선택한 학교 요약"></div>
 </div>
 <div id="days" role="group" aria-label="날짜로 고르기"></div>
+<div id="spread" role="dialog" aria-label="학생총회 확산 순서" hidden>
+<div class="sph"><h2 id="spt"></h2><button class="spx" id="spc" aria-label="확산 순서 닫기">×</button><p class="who" id="spw"></p><p class="sum" id="sps"></p></div>
+<div id="spm"><svg id="spsvg" role="group" aria-label="총회가 열린 순서를 번호로 표시한 지도"></svg><div id="spe" hidden></div></div>
+<div class="spb"><button id="spp">재생</button><div><input id="spi" type="range" min="0" step="1" aria-label="총회 순서"><div class="spd" id="spd" aria-hidden="true"></div></div><button id="spq" aria-pressed="false">정족수</button></div>
+</div>
 </section>
 <style>
 aside{background:var(--panel);overflow-y:auto;border-left:1px solid var(--rule)}
@@ -106,7 +138,7 @@ h1{font-size:30px}.in{padding:10px 16px}#next{padding:0 16px 12px}.tools{positio
 .has #legend,.has .zoom{display:none}}
 </style>
 <aside>
-<header><img src="vote.webp" alt="겨울 낮 캠퍼스 잔디광장에 구역별로 앉아 흰 비표로 표결하는 학생들을 그린 삽화"><div class="in"><h1>전국 학생총회 지도</h1><p class="lead" id="lead">자료를 불러오는 중입니다.</p></div><div id="next"></div></header>
+<header><img src="vote.webp" alt="겨울 낮 캠퍼스 잔디광장에 구역별로 앉아 흰 비표로 표결하는 학생들을 그린 삽화"><div class="in"><h1>전국 학생총회 지도</h1><p class="lead" id="lead">자료를 불러오는 중입니다.</p></div><div id="next"></div><div id="spcta"><button data-spread><span><b>확산 순서 보기</b><br><small>12월 총회가 열린 차례와 정족수 현황</small></span><b aria-hidden="true">▶</b></button></div></header>
 <div id="side">
 <div id="home">
 <div class="tools"><input id="q" type="search" placeholder="학교, 지역, 장소 찾기 (초성 가능)" aria-label="학교, 지역, 장소 찾기"><div class="chips" id="chips"></div><p class="count"><span id="say" role="status"></span><button class="link" data-reset id="reset" hidden>조건 모두 지우기</button></p></div>
@@ -207,7 +239,7 @@ function media(s,e){const c=stat(e),on=c==='est'||c==='live';
   if(!on&&c!=='plan')return'';
   return(s.ch?link(chan(s),(on?'라이브 확인하기: ':'중계 예상 채널: ')+s.ch[1],on?'live':'sub'):'')+link('https://www.youtube.com/results?search_query='+encodeURIComponent(s.name+' 학생총회')+'&sp=EgJAAQ%253D%253D','유튜브에서 실시간 방송 찾기','sub')+`<p class="cap" style="margin-top:6px">${s.ch?'학교 방송국 채널로 연결됩니다. ':''}이번 총회를 중계하는지는 아직 확인되지 않았습니다.</p>`}
 function body(s,e,top){const c=stat(e),m=Math.max(e.n||0,e.q||0)*1.08;
-  return`${e.n?`<p class="size">${nf(e.n)}명<small>${esc(e.nl)}</small></p>${top?crowd(e):''}${e.q?(top?'':`<div class="bar"><i style="width:${e.n/m*100}%"></i><u style="left:${e.q/m*100}%"></u></div>`)+`<p class="cap"><b>정족수의 ${Math.round(e.n/e.q*100)}%</b> (정족수 ${nf(e.q)}명${top?'':', 흰 선'})</p>`:''}`:e.q?`<p class="size">${nf(e.q)}명<small>개회에 필요한 인원</small></p>${top?crowd(e):''}`:''}${e.qn?`<p class="cap">${esc(e.qn)}</p>`:''}<dl><dt>날짜</dt><dd>${esc(e.when)}${c==='plan'?` <span class="old">(${left(e)})</span>`:''}</dd>${e.place?`<dt>장소</dt><dd>${esc(e.place)}</dd>`:''}<dt>안건</dt><dd>${esc(e.agenda)}</dd>${e.result?`<dt>결과</dt><dd>${esc(e.result)}</dd>`:''}${e.vote?`<dt>표결</dt><dd>${nf(e.vote[0])}명 참여, 찬성 ${nf(e.vote[1])}명(${(e.vote[1]/e.vote[0]*100).toFixed(1)}%)${e.vote.length>2?`, 반대 ${nf(e.vote[2])}명, 기권 ${nf(e.vote[3])}명`:'. 반대·기권 인원은 확인하지 못했습니다'}</dd>`:''}${e.note?`<dt>참고</dt><dd>${esc(e.note)}</dd>`:''}</dl>${media(s,e)}<p class="src">출처: ${e.src.map(x=>/^https?:/.test(x[1])?`<a href="${esc(x[1])}" target="_blank" rel="noopener">${esc(x[0])}</a>`:esc(x[0])).join(', ')}</p>`}
+  return`${e.n?`<p class="size">${nf(e.n)}명<small>${esc(e.nl)}</small></p>${top?crowd(e):''}${e.q?(top?'':`<div class="bar"><i style="width:${e.n/m*100}%"></i><u style="left:${e.q/m*100}%"></u></div>`)+`<p class="cap"><b>정족수의 ${Math.round(e.n/e.q*100)}%</b> (정족수 ${nf(e.q)}명${top?'':', 흰 선'})</p>`:''}`:e.q?`<p class="size">${nf(e.q)}명<small>개회에 필요한 인원</small></p>${top?crowd(e):''}`:''}${!e.n&&e.part?`<p class="cap"><b>중간 집계 ${e.part.ab?'약 ':''}${nf(e.part.n)}명</b> (${esc(e.part.t)} 기준${e.q?`, 정족수의 ${Math.round(e.part.n/e.q*100)}%`:''})</p>`:''}${e.qn?`<p class="cap">${esc(e.qn)}</p>`:''}<dl><dt>날짜</dt><dd>${esc(e.when)}${c==='plan'?` <span class="old">(${left(e)})</span>`:''}</dd>${e.place?`<dt>장소</dt><dd>${esc(e.place)}</dd>`:''}<dt>안건</dt><dd>${esc(e.agenda)}</dd>${e.result?`<dt>결과</dt><dd>${esc(e.result)}</dd>`:''}${e.vote?`<dt>표결</dt><dd>${nf(e.vote[0])}명 참여, 찬성 ${nf(e.vote[1])}명(${(e.vote[1]/e.vote[0]*100).toFixed(1)}%)${e.vote.length>2?`, 반대 ${nf(e.vote[2])}명, 기권 ${nf(e.vote[3])}명`:'. 반대·기권 인원은 확인하지 못했습니다'}</dd>`:''}${e.note?`<dt>참고</dt><dd>${esc(e.note)}</dd>`:''}</dl>${media(s,e)}<p class="src">출처: ${e.src.map(x=>/^https?:/.test(x[1])?`<a href="${esc(x[1])}" target="_blank" rel="noopener">${esc(x[0])}</a>`:esc(x[0])).join(', ')}</p>`}
 // 실제 인원으로 그린 좌석 그림: 점 하나가 10명, 연단을 향해 부채꼴로 앉힌다
 function crowd(e){const n=Math.round((e.n||0)/10),q=Math.round((e.q||0)/10),N=Math.max(n,q);if(!N)return'';
   const w=380,h=176,cx=w/2,cy=16;let P=[],g=16;
@@ -240,7 +272,7 @@ function lead(){const n=g=>S.filter(s=>cur(s)===g).length,late=Date.now()-new Da
   const box=(g,t,r)=>{const x=S.filter(s=>cur(s)===g);return x.length?`<button data-live style="background:#ff8a7f;margin-bottom:8px"><small>${t}</small><small style="text-align:right">${r}</small><b>${esc(x.map(s=>s.short).join(', '))}</b><span class="r">보기</span></button>`:''};
   $('next').innerHTML=box('live','지금 진행 중인 총회','보도·중계로 확인')+box('est','공지된 시작 시각이 지난 총회','개회 여부 미확인')+(f?`<button ${tie.length>1?`data-day="${f.events[0].start.slice(0,10)}"`:`data-s="${f.id}"`}><small>다음 총회</small><small style="text-align:right">${esc(f.events[0].when.slice(6))}</small><b>${esc(tie.length>1?`${f.short} 외 ${tie.length-1}곳 동시`:f.short)}</b><span class="r">${left(f.events[0])}</span></button>`:'')}
 function quorum(){const a=S.flatMap(s=>s.events.filter(e=>stat(e)==='held'&&e.n&&e.q).map(e=>({s,e}))).sort((x,y)=>x.e.start<y.e.start?-1:1),m=Math.max(...a.map(o=>o.e.n/o.e.q))*1.04;
-  $('quorum').innerHTML=a.length?`<h3>이번 달 열린 총회의 정족수 대비 참석</h3><p class="cap" style="padding:0 20px 6px">날짜순. 흰 선이 정족수입니다. 집계 시점과 정족수 규정이 학교마다 다릅니다.</p>`+a.map(({s,e})=>`<button class="q" data-s="${s.id}"><span><b>${esc(s.short)}</b> <small>${md(e)}, ${esc(e.nl)}</small></span><span><b>${Math.round(e.n/e.q*100)}%</b></span><span class="bar"><i style="width:${e.n/e.q/m*100}%"></i><u style="left:${100/m}%"></u></span><small>${nf(e.n)}명</small><small>정족수 ${nf(e.q)}명</small></button>`).join(''):''}
+  $('quorum').innerHTML=a.length?`<h3>이번 달 열린 총회의 정족수 대비 참석</h3><p class="cap" style="padding:0 20px 6px">날짜순. 흰 선이 정족수입니다. 집계 시점과 정족수 규정이 학교마다 다릅니다.</p>`+a.map(({s,e})=>`<button class="q" data-s="${s.id}"><span><b>${esc(s.short)}</b> <small>${md(e)}, ${esc(e.nl)}</small></span><span><b>${Math.round(e.n/e.q*100)}%</b></span><span class="bar"><i style="width:${e.n/e.q/m*100}%"></i><u style="left:${100/m}%"></u></span><small>${nf(e.n)}명</small><small>정족수 ${nf(e.q)}명</small></button>`).join(''):'';if(SP.on)spBuild()}
 document.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;
   if(t.dataset.s)open(S.find(s=>s.id===t.dataset.s));
   else if(t.dataset.day){if(sel)close();day=t.dataset.day;filter='all';render();frame()}
@@ -260,11 +292,71 @@ function size(){const r=$('stage').getBoundingClientRect();if(!r.width||!topo||(
   munis=f.map(x=>({t:x.properties.n.replace(/^(.+시)(.+구)$/,'$1 $2'),xy:path.centroid(x)}));PROV=PL.map(p=>({t:p[0],xy:proj([p[1],p[2]])}));
   zoom.extent([[0,0],[W,H]]).translateExtent(wide?[[0,0],[W,H]]:[[-20,0],[proj([132.3,37])[0],H]]);
   if(ll){const p=proj(ll);svg.call(zoom.transform,d3.zoomIdentity.translate(W/2,H/2).scale(gk).translate(-p[0],-p[1]))}else svg.call(zoom.transform,d3.zoomIdentity)}
+// ── 확산 순서: 이번 달 총회를 공지된 시작 시각 순으로 한 단계씩 보여 준다 ──
+const SP={on:false,i:0,t:0,steps:[],all:[]},spW='일월화수목금토';
+const region=a=>/^서울/.test(a)?'서울':/^(경기|인천)/.test(a)?'경기·인천':/^강원/.test(a)?'강원':/^(대전|세종|충)/.test(a)?'충청':/^(전|광주)/.test(a)?'호남':/^제주/.test(a)?'제주':'영남';
+const kd=x=>`${+x.slice(5,7)}월 ${+x.slice(8,10)}일`,wd=x=>spW[new Date(x.slice(0,10)+'T00:00:00Z').getUTCDay()];
+function spBuild(){const ev=S.flatMap(s=>s.events.filter(e=>e.start>=THIS).map(e=>({s,e,c:stat(e)}))).sort((a,b)=>new Date(a.e.start)-new Date(b.e.start)||a.s.name.localeCompare(b.s.name,'ko'));
+  const a=SP.all=ev.filter(o=>!['fail','off'].includes(o.c));SP.steps=[];a.forEach(o=>{const l=SP.steps.at(-1);if(l&&+new Date(l[0].e.start)===+new Date(o.e.start))l.push(o);else SP.steps.push([o]);o.k=SP.steps.length-1});SP.steps.forEach(g=>g.forEach(o=>o.r=a.indexOf(g[0])+1));
+  SP.fail=ev.filter(o=>o.c==='fail');SP.push=S.filter(s=>s.events[0]?.status==='push').map(s=>({s,e:s.events[0],c:'push'}));
+  const n=SP.steps.length;$('spi').max=n;let days=[],p='';SP.steps.forEach((g,i)=>{const d=g[0].e.start.slice(0,10);if(d!==p)days.push([i,d,!['plan'].includes(g[0].c)]);p=d});
+  $('spd').innerHTML=days.filter((()=>{let x=-99;return d=>{const p=d[0]/n*($('spd').clientWidth||300);if(p-x<36)return false;x=p;return true}})()).map(d=>`<span class="${d[2]?'':'f'}" style="left:${d[0]/n*100}%">${+d[1].slice(8)}일</span>`).join('');
+  spLay();spShow(Math.min(SP.i,n),false)}
+// 겹치는 학교는 번호가 읽히도록 조금 밀어내고, 실제 위치를 가는 선으로 잇는다
+function spLay(){const b=$('spm').getBoundingClientRect(),w=b.width,h=b.height;if(!w||!topo||!SP.steps.length)return;const wide=w>640,R=wide?14:12;SP.R=R;SP.w=w;SP.h=h;$('spsvg').setAttribute('viewBox',`0 0 ${w} ${h}`);
+  const iw=wide?Math.min(420,w*.46):w-16,ih=wide?Math.min(330,h*.5):Math.max(150,h*.4),B=SP.B=wide?[w-iw-10,h-ih-10,iw,ih]:[8,h-ih-4,iw,ih];
+  const mp=(e,a,c)=>d3.geoMercator().fitExtent(e,{type:'MultiPoint',coordinates:[a,c]}),pn=wide?mp([[8,4],[w-8,h-8]],[125.6,33.05],[131.95,38.65]):mp([[4,2],[w-4,h-ih-12]],[125.6,33.05],[131.95,38.65]),ps=mp([[B[0]+24,B[1]+28],[B[0]+iw-24,B[1]+ih-14]],[126.86,37.452],[127.11,37.645]);
+  if(wide){const t=pn.translate(),x=pn([125.6,36])[0];pn.translate([t[0]-x+6,t[1]])}
+  const o=topo.objects.m,geo=topojson.feature(topo,o),bd=topojson.mesh(topo,o,(a,c)=>a===c||a.properties.c.slice(0,2)!==c.properties.c.slice(0,2)),A=d3.geoPath(pn),C=d3.geoPath(ps),dk=pn([131.8647,37.2411]),ul=pn([130.86,37.5]),SQ=pn([126.99,37.56]);SP.sq=SQ;
+  const seoul={type:'FeatureCollection',features:geo.features.filter(f=>/^11/.test(f.properties.c))};
+  SP.bg=`<path class="m" d="${A(geo)}"/><path class="p" d="${A(bd)}"/><circle class="m" cx="${dk[0]}" cy="${dk[1]}" r="2.5" style="stroke:var(--edge)"/><text class="t" text-anchor="middle" x="${Math.min(dk[0],w-16)}" y="${dk[1]-7}">독도</text><text class="t" text-anchor="middle" x="${ul[0]}" y="${ul[1]-14}">울릉도</text>
+  <clipPath id="spk"><rect x="${B[0]}" y="${B[1]}" width="${iw}" height="${ih}" rx="10"/></clipPath><rect x="${B[0]}" y="${B[1]}" width="${iw}" height="${ih}" rx="10" fill="#0a3239"/><g clip-path="url(#spk)"><path class="m" d="${C(geo)}" opacity=".45"/><path class="m" d="${C(seoul)}" style="stroke-width:1"/></g><rect x="${B[0]}" y="${B[1]}" width="${iw}" height="${ih}" rx="10" fill="none" stroke="var(--edge)"/><text x="${B[0]+12}" y="${B[1]+20}">서울 확대</text>`;
+  const N=[...SP.all,...SP.fail,...SP.push],nodes=N.map(q=>{q.se=region(q.s.area)==='서울';const p=(q.se?ps:pn)([q.s.lon,q.s.lat]);q.x0=q.x=p[0];q.y0=q.y=p[1];q.vx=q.vy=0;q.rr=q.c==='push'?R-4:q.c==='fail'?9:R;return q});
+  for(const g of [true,false]){const a=nodes.filter(q=>q.se===g),fx=g?[]:[{x:SQ[0],y:SQ[1],fx:SQ[0],fy:SQ[1],x0:SQ[0],y0:SQ[1],rr:R+5}],sim=d3.forceSimulation([...a,...fx]).force('x',d3.forceX(q=>q.x0).strength(.25)).force('y',d3.forceY(q=>q.y0).strength(.25)).force('c',d3.forceCollide(q=>q.rr+1.5).iterations(4)).stop();sim.tick(150);
+    const L=g?[B[0]+R+4,B[1]+R+22,B[0]+iw-R-4,B[1]+ih-R-4]:[R+2,R+2,w-R,h];a.forEach(q=>{q.x=Math.max(L[0],Math.min(L[2],q.x));q.y=Math.max(L[1],Math.min(L[3],q.y))});
+SP.wide=wide;SP.ih=ih}}
+// 이름표는 보이는 학교만 놓고 자리를 잡되, 지금 순서의 학교부터 놓는다
+function spLab(V,k){const R=SP.R,B=SP.B,SQ=SP.sq,w=SP.w,h=SP.h;for(const g of [true,false]){const a=V.filter(q=>q.se===g),box=a.map(q=>[q.x-q.rr,q.y-q.rr,q.x+q.rr,q.y+q.rr]);
+  if(g)box.push([B[0],B[1],B[0]+80,B[1]+26]);else{box.push([SQ[0]-R-38,SQ[1]-10,SQ[0]+R+4,SQ[1]+R+4]);if(SP.wide)box.push([B[0],B[1],B[0]+B[2],B[1]+B[3]])}
+  const X=g?[B[0]+3,B[1]+3,B[0]+B[2]-3,B[1]+B[3]-3]:[2,2,w-2,SP.wide?h-2:h-SP.ih-6];
+  a.sort((p,q)=>(q.k===k)-(p.k===k)||(p.c==='push')-(q.c==='push')||(q.s.flag||0)-(p.s.flag||0)).forEach(q=>{const t=q.s.short,tw=wid(t,13,8),r=q.rr+3,C=[[r,5,'start',[q.x+r,q.y-8,q.x+r+tw,q.y+8]],[-r,5,'end',[q.x-r-tw,q.y-8,q.x-r,q.y+8]],[0,r+11,'middle',[q.x-tw/2,q.y+r-1,q.x+tw/2,q.y+r+14]],[0,-r-1,'middle',[q.x-tw/2,q.y-r-13,q.x+tw/2,q.y-r+1]]],inn=v=>v[0]>=X[0]&&v[1]>=X[1]&&v[2]<=X[2]&&v[3]<=X[3];
+    q.l=C.find(c=>inn(c[3])&&!box.some(z=>z[0]<c[3][2]&&z[2]>c[3][0]&&z[1]<c[3][3]&&z[3]>c[3][1]))||(q.k===k?C.find(c=>inn(c[3])):null);if(q.l)box.push(q.l[3])})}}
+const spMark=(q,now,i)=>{const col=q.c==='push'?'#cfe0dc':q.c==='fail'?'#f6efdc':['plan','wait'].includes(q.c)?'#ffd27a':q.c==='held'?'#ff7f61':'#ff6a5e',full=['held','live'].includes(q.c),far=Math.hypot(q.x-q.x0,q.y-q.y0)>5;
+  return(far?`<path d="M${q.x0} ${q.y0}L${q.x} ${q.y}" stroke="${col}" stroke-width="1.2" opacity=".7"/><circle cx="${q.x0}" cy="${q.y0}" r="2" fill="${col}"/>`:'')+(now?`<circle class="spr" cx="${q.x}" cy="${q.y}" r="${q.rr}" stroke="${col}"/>`:'')+
+  `<g class="mk" tabindex="0" role="button" data-s="${q.s.id}" aria-label="${esc([q.r?q.r+'번째':'',q.s.name,q.e.when,ST[q.c][0]].filter(Boolean).join(', '))}"><g transform="translate(${q.x},${q.y})"><g class="${now?'spn':''}">${q.c==='fail'?`<circle r="9" fill="#06262c"/><path d="M-4-4 4 4M4-4-4 4" stroke="${col}" stroke-width="2.5"/>`:q.c==='push'?`<circle r="${q.rr-2}" fill="#06262c" stroke="${col}" stroke-width="1.8" stroke-dasharray="3 3"/>`:`<circle r="${q.rr-1}" fill="${full?col:'#06262c'}" stroke="${col}" stroke-width="2.5"${q.c==='est'?' stroke-dasharray="4 2.5"':''}/><text class="n" y="4.8" style="fill:${full?'#06262c':col}">${q.r}</text>`}</g>${q.l?`<text x="${q.l[0]}" y="${q.l[1]}" text-anchor="${q.l[2]}"${q.c==='push'?' class="t"':''}>${esc(q.s.short)}</text>`:''}</g></g>`};
+function spShow(i,anim=true){const n=SP.steps.length;if(!n)return;SP.i=i;const end=i>=n,g=SP.steps[Math.min(i,n-1)],e=g[0].e,seen=SP.all.filter(q=>q.k<=i),last=i>=n-1;
+  $('spi').value=i;$('spi').setAttribute('aria-valuetext',end?'정족수 현황':`${kd(e.start)} ${e.start.slice(11,16)} ${g.map(q=>q.s.short).join(', ')}`);$('spi').style.accentColor=!end&&g[0].c==='plan'?'':'#ff7f61';$('spq').setAttribute('aria-pressed',end);$('spe').hidden=!end;$('spsvg').style.visibility=end?'hidden':'';$('spp').textContent=SP.t?'멈춤':end?'다시 보기':'재생';
+  if(end)return spEnd();
+  const st={plan:['예정',''],est:['확인 전','h'],live:['진행 확인','h'],held:['개최됨','h'],wait:['결과 확인 전','']},same=g.every(q=>q.c===g[0].c)?g[0].c:g.some(q=>q.c==='held')?'held':g[0].c;
+  $('spt').innerHTML=`${kd(e.start)} (${wd(e.start)}) ${e.start.slice(11,16)}<i class="${st[same][1]}">${st[same][0]}</i>`;
+  $('spw').textContent=`${g[0].r}번째${g.length>1?` (${g.length}곳 동시)`:''}: ${g.map(q=>q.s.short).join(', ')}`;
+  const c=d3.rollups(seen,v=>v.length,q=>region(q.s.area)).sort((a,b)=>b[1]-a[1]);$('sps').textContent=`${g[0].c==='plan'?'예정 포함 ':''}누적 ${seen.length}곳: ${c.map(x=>x.join(' ')).join(', ')}${last&&SP.push.length?`. 점선은 소집 추진 중인 ${SP.push.length}곳`:''}`;
+  const se=seen.filter(q=>q.se).length,ns=anim&&g.some(q=>q.se),R=SP.R,[x,y]=SP.sq||[0,0];
+  const fl=SP.fail.filter(q=>new Date(q.e.start)<=new Date(e.start));spLab([...seen,...fl,...(last?SP.push:[])],i);
+  $('spsvg').innerHTML=(SP.bg||'')+(last?SP.push.map(q=>spMark(q,false)).join(''):'')+fl.map(q=>spMark(q,false)).join('')+(ns?`<circle class="spr" cx="${x}" cy="${y}" r="${R+4}" stroke="#f6efdc"/>`:'')+`<circle cx="${x}" cy="${y}" r="${R+3}" fill="${se?'#f6efdc':'#06262c'}" stroke="#f6efdc" stroke-width="2"/><text class="n" x="${x}" y="${y+5}" style="fill:${se?'#06262c':'#f6efdc'}">${se}</text><text x="${x-R-7}" y="${y+5}" text-anchor="end">서울</text>`+seen.map(q=>spMark(q,anim&&q.k===i,i)).join('')}
+const spRow=(q,n,t,cls='',ab='')=>{const m=1.6,p=q.e.q&&n?n/q.e.q:0;return`<button class="q ${cls}" data-s="${q.s.id}"><span><b>${esc(q.s.short)}</b> <small>${esc(t)}</small></span><span><b>${p?Math.round(p*100)+'%':q.e.q?'인원 확인 전':'정족수 확인 전'}</b></span><span class="bar"><i style="width:${Math.min(p/m,1)*100}%"></i><u style="left:${100/m}%"></u></span><small>${n?ab+nf(n)+'명':''}</small><small>${q.e.q?`정족수 ${nf(q.e.q)}명`:''}</small></button>`};
+function spEnd(){const a=SP.all,now=a.filter(q=>q.c==='est'),wait=a.filter(q=>q.c==='wait'),ok=a.filter(q=>['held','live'].includes(q.c)),nx=a.find(q=>q.c==='plan');
+  $('spt').textContent='정족수 현황';$('spw').textContent=now.length?`지금 채우는 중: ${now.map(q=>q.s.short).join(', ')}`:`정족수를 채운 총회 ${ok.length}곳`;$('sps').textContent=`${D.asof} 자료 기준. 흰 선이 정족수입니다.`;
+  const part=q=>q.e.part?`${q.e.part.t} 기준 중간 집계`:'개회 여부 미확인';
+  $('spe').innerHTML=`<h3>지금 정족수를 채우는 중 <b>${now.length}곳</b></h3>`+(now.length?`<p class="cap">시작 시각이 지났고 개회가 아직 확인되지 않은 학교입니다. 공지된 시각부터 8시간 동안 표시합니다.</p><div class="g">${now.map(q=>spRow(q,q.e.part?.n,part(q),'now',q.e.part?.ab?'약 ':'')).join('')}</div>`:`<p class="cap">지금은 없습니다.${nx?` 다음 총회는 ${esc(nx.e.when.replace('2026년 ',''))} ${esc(a.filter(q=>q.e.start===nx.e.start).map(q=>q.s.short).join(', '))}입니다.`:''}</p>`)
+  +(ok.length?`<h3>정족수를 채워 개회한 학교 <b>${ok.length}곳</b></h3><div class="g">${ok.map(q=>spRow(q,q.e.n,`${md(q.e)}${q.e.nl?', '+q.e.nl:''}`)).join('')}</div>`:'')
+  +(wait.length?`<h3>시작 후 8시간이 지났지만 결과를 확인하지 못한 학교 <b>${wait.length}곳</b></h3><div class="g">${wait.map(q=>spRow(q,q.e.part?.n,part(q),'now',q.e.part?.ab?'약 ':'')).join('')}</div>`:'')
+  +(SP.fail.length?`<h3>무산 <b>${SP.fail.length}곳</b></h3>${SP.fail.map(q=>`<p class="cap"><b>${esc(q.s.short)}</b> ${md(q.e)}, ${esc(q.e.result||'')}</p>`).join('')}`:'')
+  +`<details><summary>전체 순서 목록 보기</summary><ol>${a.map(q=>`<li><button data-s="${q.s.id}"><b>${q.r}</b><span>${md(q.e)} ${wd(q.e.start)} ${q.e.start.slice(11,16)}</span><b>${esc(q.s.short)}</b><small>${ST[q.c][0]}</small></button></li>`).join('')}</ol></details><p class="cap" style="margin-top:14px">순서는 공지된 시작 시각 기준이며, 같은 시각이면 같은 번호입니다. 먼저 연 학교가 다른 학교에 영향을 주었다는 뜻은 아닙니다. 보도로 확인한 학교만 있어 실제와 다를 수 있습니다.</p>`}
+const spStop=()=>{clearInterval(SP.t);SP.t=0;$('spp').textContent=SP.i>=SP.steps.length?'다시 보기':'재생'};
+function spPlay(){if(SP.i>=SP.steps.length)SP.i=-1;clearInterval(SP.t);const f=()=>{const j=SP.i+1;if(j>=SP.steps.length){spStop();spShow(SP.steps.length)}else spShow(j)};SP.t=setInterval(f,1200);f()}
+function spOpen(play=true){if(sel)close();SP.on=true;SP.f=document.activeElement;$('spread').hidden=false;document.body.style.overflow=mobile()?'hidden':'';history.replaceState(null,'','#spread');SP.i=0;spBuild();$('spp').focus({preventScroll:true});if(play&&!matchMedia('(prefers-reduced-motion:reduce)').matches){SP.i=-1;spPlay()}}
+function spClose(){if(!SP.on)return;spStop();SP.on=false;$('spread').hidden=true;document.body.style.overflow='';if(location.hash==='#spread')history.replaceState(null,'','#');SP.f?.focus?.({preventScroll:true})}
+$('spc').onclick=spClose;$('spp').onclick=()=>SP.t?spStop():spPlay();$('spi').oninput=()=>{spStop();spShow(+$('spi').value)};$('spq').onclick=()=>{spStop();spShow(SP.steps.length)};
+document.querySelectorAll('[data-spread]').forEach(b=>b.onclick=()=>spOpen());
+$('spread').addEventListener('click',e=>{const m=e.target.closest('[data-s]');if(m){e.stopPropagation();spClose();open(S.find(s=>s.id===m.dataset.s))}});
+$('spread').addEventListener('keydown',e=>{if(e.key==='Escape'){e.stopPropagation();spClose()}else if((e.key==='Enter'||e.key===' ')&&e.target.matches?.('.mk')){e.preventDefault();e.target.dispatchEvent(new MouseEvent('click',{bubbles:true}))}});
+new ResizeObserver(()=>{if(SP.on){spLay();spShow(SP.i<0?0:SP.i,false)}}).observe($('spm'));
 $('key').innerHTML=['live','est','plan','wait','held','old','push','fail','none'].map(c=>`<li>${icon(c)}${ST[c][0]}</li>`).join('');$('legend').open=$('stage').clientWidth>880;
 Promise.all(['events.json','korea.json'].map(u=>fetch(u).then(r=>r.json()))).then(([d,t])=>{D=d;S=d.schools;topo=t;size();render();quorum();
   $('log').innerHTML=d.log.map(l=>`<li>${esc(l.t)}: ${esc(l.x)}</li>`).join('');
   const ro=new ResizeObserver(size);ro.observe($('stage'));
-  const route=()=>{const s=S.find(s=>s.id===location.hash.slice(1));if(s&&s!==sel)open(s)};route();addEventListener('hashchange',route);
+  const route=()=>{if(location.hash==='#spread'){if(!SP.on)spOpen();return}const s=S.find(s=>s.id===location.hash.slice(1));if(s&&s!==sel){spClose();open(s)}};route();addEventListener('hashchange',route);
   setInterval(()=>{if(sel){lead();draw()}else if(!document.activeElement?.closest('#lists,#days,#chips,#next'))render()},60000)}).catch(e=>{console.error(e);$('lead').textContent='자료를 불러오지 못했습니다. 페이지를 새로 고쳐 주세요.'});
 }
 </script></body></html>
