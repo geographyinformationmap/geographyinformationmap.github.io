@@ -1,0 +1,1166 @@
+{
+ "asof": "2026년 12월 22일 14:10",
+ "schools": [
+  {
+   "id": "snu",
+   "name": "서울대학교",
+   "short": "서울대",
+   "area": "서울 관악구",
+   "lat": 37.4599,
+   "lon": 126.9519,
+   "flag": 1,
+   "ch": [
+    "onairsub",
+    "서울대학교 방송 SUB"
+   ],
+   "note": null,
+   "events": [
+    {
+     "status": "plan",
+     "start": "2026-12-22T18:30:00+09:00",
+     "when": "2026년 12월 22일 18:30",
+     "place": "관악캠퍼스 아크로폴리스 광장",
+     "q": 1631,
+     "agenda": "대법원장 탄핵소추 규탄 결의, 헌법재판소의 공정하고 신속한 심리 촉구, 후속 행동 위임",
+     "note": "소집 연서명 971명 (요건 500명)",
+     "src": [
+      [
+       "SBS",
+       "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901260"
+      ],
+      [
+       "네이트 뉴스",
+       "https://m.news.nate.com/view/20261220n11488"
+      ]
+     ]
+    },
+    {
+     "status": "held",
+     "start": "2024-12-05T20:20:00+09:00",
+     "when": "2024년 12월 5일 20:20",
+     "place": "아크로폴리스 광장",
+     "n": 2707,
+     "nl": "참석",
+     "q": 1551,
+     "agenda": "윤석열 대통령 퇴진 요구",
+     "result": "찬성 98.4%로 가결",
+     "video": {
+      "id": "pRQDSKW6TuQ",
+      "label": "서울대학교 방송 SUB"
+     },
+     "src": [
+      [
+       "머니투데이",
+       "https://v.daum.net/v/20241205224919909"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kangwon",
+   "name": "강원대학교",
+   "short": "강원대",
+   "area": "강원 춘천시",
+   "lat": 37.869,
+   "lon": 127.7447,
+   "flag": 1,
+   "ch": null,
+   "note": null,
+   "events": [
+    {
+     "status": "push",
+     "start": null,
+     "when": "일정 미정",
+     "agenda": "대법원장 탄핵소추 관련 안건",
+     "note": "춘천캠퍼스 소집 연서명 735명으로 요건(500명) 충족 (12월 22일 11시 마감). 회칙상 소집 요구 뒤 14일 안에 총회를 소집해야 합니다.",
+     "src": [
+      [
+       "파이낸셜뉴스",
+       "https://www.fnnews.com/news/202612221346375710"
+      ],
+      [
+       "노컷뉴스",
+       "https://www.nocutnews.co.kr/news/6625455"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chungbuk",
+   "name": "충북대학교",
+   "short": "충북대",
+   "area": "충북 청주시",
+   "lat": 36.6287,
+   "lon": 127.4565,
+   "flag": 1,
+   "ch": null,
+   "note": "12월 11일 충남대와 공동 시국선언을 냈습니다. 학생총회 소집 소식은 확인되지 않았습니다.",
+   "events": []
+  },
+  {
+   "id": "cnu",
+   "name": "충남대학교",
+   "short": "충남대",
+   "area": "대전 유성구",
+   "lat": 36.3688,
+   "lon": 127.3467,
+   "flag": 1,
+   "ch": null,
+   "note": "12월 11일 충북대와 공동 시국선언을 냈습니다. 학생총회 소집 소식은 확인되지 않았습니다.",
+   "events": []
+  },
+  {
+   "id": "jbnu",
+   "name": "전북대학교",
+   "short": "전북대",
+   "area": "전북 전주시",
+   "lat": 35.8468,
+   "lon": 127.1294,
+   "flag": 1,
+   "ch": null,
+   "note": null,
+   "events": [
+    {
+     "status": "plan",
+     "start": "2026-12-28T18:00:00+09:00",
+     "when": "2026년 12월 28일 18:00",
+     "place": "역사의광장",
+     "agenda": "대법원장 탄핵소추안 가결 규탄 결의, 후속 행동의 중앙운영위원회 위임",
+     "note": "전체학생대표자회의에서 소집 의결",
+     "src": [
+      [
+       "파이낸셜뉴스",
+       "https://www.fnnews.com/news/202612212151566461"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jnu",
+   "name": "전남대학교",
+   "short": "전남대",
+   "area": "광주 북구",
+   "lat": 35.1761,
+   "lon": 126.9059,
+   "flag": 1,
+   "ch": [
+    "CUBroadcasting",
+    "전남대학교 방송국 CUB"
+   ],
+   "note": null,
+   "events": [
+    {
+     "status": "plan",
+     "start": "2026-12-23T13:00:00+09:00",
+     "when": "2026년 12월 23일 13:00",
+     "place": "민주마루",
+     "q": 1523,
+     "agenda": "대법원장 탄핵소추에 대한 공식 입장 결정, 후속 절차 위임",
+     "note": "총학생회장은 규탄을 전제하지 않고 다양한 의견을 듣는 자리라고 설명했습니다.",
+     "src": [
+      [
+       "네이트 뉴스",
+       "https://m.news.nate.com/view/20261221n17973"
+      ],
+      [
+       "트루스데일리(연합뉴스 인용)",
+       "https://www.truthdaily.co.kr/news/articleView.html?idxno=7770"
+      ]
+     ]
+    },
+    {
+     "status": "fail",
+     "start": "2026-06-09T16:00:00+09:00",
+     "when": "2026년 6월 9일 16:00",
+     "place": "민주마루",
+     "n": 285,
+     "nl": "참석",
+     "q": 1667,
+     "agenda": "참정권 침해에 대한 중앙선거관리위원회 규탄 결의",
+     "result": "정족수 미달로 무산",
+     "video": {
+      "id": "7CZNbqtwZgU",
+      "label": "전남대학교 방송국 CUB"
+     },
+     "src": [
+      [
+       "네이트 뉴스",
+       "https://m.news.nate.com/view/20261221n17973"
+      ],
+      [
+       "뉴시스",
+       "https://m.news.nate.com/view/20260609n28576"
+      ]
+     ]
+    },
+    {
+     "status": "held",
+     "start": "2024-12-12T15:00:00+09:00",
+     "when": "2024년 12월 12일",
+     "n": 1500,
+     "nl": "참석(약)",
+     "agenda": "비상계엄 선포에 따른 윤석열 퇴진 결의",
+     "video": {
+      "id": "Ne4H8hNoL8s",
+      "label": "전남대학교 방송국 CUB"
+     },
+     "src": [
+      [
+       "전남대학교 신문방송사",
+       "http://cnumedia.jnu.ac.kr/news/articleView.html?idxno=3201"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "knu",
+   "name": "경북대학교",
+   "short": "경북대",
+   "area": "대구 북구",
+   "lat": 35.8886,
+   "lon": 128.6103,
+   "flag": 1,
+   "ch": [
+    "knubs1555",
+    "경북대 방송국 KNUBS"
+   ],
+   "note": null,
+   "events": [
+    {
+     "status": "plan",
+     "start": "2026-12-28T18:30:00+09:00",
+     "when": "2026년 12월 28일 18:30",
+     "place": "대구캠퍼스 대운동장",
+     "q": 2000,
+     "agenda": "대법원장 탄핵소추 규탄 관련 안건",
+     "src": [
+      [
+       "세계일보",
+       "https://www.segye.com/newsView/20261222505211"
+      ],
+      [
+       "트루스데일리(연합뉴스 인용)",
+       "https://www.truthdaily.co.kr/news/articleView.html?idxno=7770"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pnu",
+   "name": "부산대학교",
+   "short": "부산대",
+   "area": "부산 금정구",
+   "lat": 35.2332,
+   "lon": 129.079,
+   "flag": 1,
+   "ch": [
+    "channelpnu",
+    "채널PNU 부산대학교 방송국"
+   ],
+   "note": null,
+   "events": [
+    {
+     "status": "held",
+     "start": "2026-12-21T18:00:00+09:00",
+     "when": "2026년 12월 21일 18:00",
+     "place": "시월광장 넉넉한터",
+     "n": 3861,
+     "nl": "개의 시점 참석",
+     "q": 3164,
+     "agenda": "대법원장 탄핵소추안 가결 규탄 결의, 후속 행동의 중앙운영위원회 위임",
+     "result": "1호 안건 가결",
+     "vote": [
+      3529,
+      3487
+     ],
+     "note": "소집 5시간 46분 만인 23:46 개의",
+     "video": {
+      "id": "gAjn5LM64sk",
+      "label": "채널PNU 부산대학교 방송국"
+     },
+     "src": [
+      [
+       "펜앤마이크",
+       "https://www.pennmike.com/news/articleView.html?idxno=134963"
+      ],
+      [
+       "노컷뉴스",
+       "https://www.nocutnews.co.kr/news/6625244"
+      ],
+      [
+       "경향신문",
+       "https://khan.co.kr/article/202612220737001"
+      ]
+     ]
+    },
+    {
+     "status": "held",
+     "start": "2018-12-01T00:00:00+09:00",
+     "when": "2018년 12월",
+     "n": 4300,
+     "nl": "참석(약)",
+     "agenda": "학칙 개정 반대, 총장 직선제 학생 투표권 확대",
+     "src": [
+      [
+       "네이트 뉴스",
+       "https://m.news.nate.com/view/20261221n34840"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gnu",
+   "name": "경상국립대학교",
+   "short": "경상국립대",
+   "area": "경남 진주시",
+   "lat": 35.154,
+   "lon": 128.0985,
+   "flag": 1,
+   "ch": null,
+   "note": "학생총회 소집 소식은 확인되지 않았습니다.",
+   "events": []
+  },
+  {
+   "id": "jeju",
+   "name": "제주대학교",
+   "short": "제주대",
+   "area": "제주 제주시",
+   "lat": 33.456,
+   "lon": 126.5618,
+   "flag": 1,
+   "ch": null,
+   "note": "학생총회 소집 소식은 확인되지 않았습니다.",
+   "events": []
+  },
+  {
+   "id": "korea",
+   "name": "고려대학교",
+   "short": "고려대",
+   "area": "서울 성북구",
+   "lat": 37.5895,
+   "lon": 127.0323,
+   "flag": 0,
+   "ch": [
+    "KUTV1989",
+    "고려대학교 교육TV방송국 KUTV"
+   ],
+   "note": null,
+   "events": [
+    {
+     "status": "held",
+     "start": "2026-12-17T18:30:00+09:00",
+     "when": "2026년 12월 17일 18:30 ~ 18일 03:37",
+     "place": "서울캠퍼스 중앙광장",
+     "n": 2151,
+     "nl": "개의 시점 참석",
+     "q": 2000,
+     "agenda": "대법원장 탄핵소추안 가결 규탄 결의, 후속 행동의 중앙운영위원회 위임",
+     "result": "두 안건 모두 가결",
+     "vote": [
+      2201,
+      2166,
+      9,
+      26
+     ],
+     "note": "재학생 748명이 소집 요구. 18일 01:04 개의",
+     "video": {
+      "id": "y66tYxay3q0",
+      "label": "고려대학교 교육TV방송국 KUTV"
+     },
+     "src": [
+      [
+       "아시아경제",
+       "https://view.asiae.co.kr/article/2026121807122617426"
+      ],
+      [
+       "연합뉴스",
+       "https://www.koreancenter.or.kr/news/articleView.html?idxno=1455876"
+      ]
+     ]
+    },
+    {
+     "status": "held",
+     "start": "2024-12-06T13:00:00+09:00",
+     "when": "2024년 12월 6일",
+     "place": "중앙광장",
+     "n": 2152,
+     "nl": "참석",
+     "agenda": "비상계엄 사태에 대한 결의, 후속 행동 논의",
+     "result": "찬성 2,145표로 가결",
+     "video": {
+      "id": "5r_GVuE_1pU",
+      "label": "고려대학교 교육TV방송국 KUTV"
+     },
+     "src": [
+      [
+       "주간경향",
+       "https://weekly.khan.co.kr/article/202612180144001"
+      ],
+      [
+       "쿠키뉴스",
+       "https://www.kukinews.com/article/view/kuk202412120286"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yonsei",
+   "name": "연세대학교",
+   "short": "연세대",
+   "area": "서울 서대문구",
+   "lat": 37.564,
+   "lon": 126.938,
+   "flag": 0,
+   "ch": [
+    "ybs1959",
+    "연세교육방송국 YBS"
+   ],
+   "note": null,
+   "events": [
+    {
+     "status": "held",
+     "start": "2026-12-22T00:00:00+09:00",
+     "when": "2026년 12월 22일 00:00 ~ 06:17",
+     "place": "신촌캠퍼스 중앙도서관 앞 잔디광장",
+     "n": 3767,
+     "nl": "최대 참석(02:23)",
+     "q": 2710,
+     "agenda": "대법원장 탄핵소추안 가결 규탄 결의",
+     "result": "가결",
+     "vote": [
+      2780,
+      2714,
+      13,
+      53
+     ],
+     "note": "개의 시각은 보도에 따라 00:40(2,891명)과 01:47(3,767명)로 다릅니다.",
+     "video": {
+      "id": "TOE09zXSBOo",
+      "label": "연세교육방송국 YBS"
+     },
+     "src": [
+      [
+       "세계일보",
+       "https://www.segye.com/newsView/20261222503200"
+      ],
+      [
+       "뉴시스",
+       "https://m.news.nate.com/view/20261222n03398"
+      ],
+      [
+       "SBS",
+       "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903743"
+      ]
+     ]
+    },
+    {
+     "status": "held",
+     "start": "2024-12-12T19:00:00+09:00",
+     "when": "2024년 12월 12일",
+     "place": "신촌캠퍼스 잔디광장",
+     "n": 2733,
+     "nl": "표결 참여",
+     "agenda": "비상계엄 선포에 따른 대통령 퇴진 요구",
+     "result": "가결",
+     "vote": [
+      2733,
+      2704,
+      8,
+      21
+     ],
+     "src": [
+      [
+       "쿠키뉴스",
+       "https://www.kukinews.com/article/view/kuk202412120286"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cau",
+   "name": "중앙대학교 서울캠퍼스",
+   "short": "중앙대 서울",
+   "area": "서울 동작구",
+   "lat": 37.5051,
+   "lon": 126.9571,
+   "flag": 0,
+   "ch": [
+    "ubsvideo",
+    "중앙대학교 방송국 UBS"
+   ],
+   "note": null,
+   "events": [
+    {
+     "status": "held",
+     "start": "2026-12-21T17:30:00+09:00",
+     "when": "2026년 12월 21일 17:30",
+     "place": "영신관 앞 잔디광장",
+     "n": 2803,
+     "nl": "1호 안건 표결 참여",
+     "q": 2384,
+     "agenda": "대법원장 탄핵소추안 가결 규탄 결의, 후속 행동의 중앙운영위원회 위임",
+     "result": "두 안건 모두 가결",
+     "vote": [
+      2803,
+      2521
+     ],
+     "note": "소집 3시간 26분 만인 20:56 정족수 충족",
+     "video": {
+      "id": "ivKaYpNqWuQ",
+      "label": "중앙대학교 방송국 UBS"
+     },
+     "src": [
+      [
+       "매일일보",
+       "https://www.m-i.kr/news/articleView.html?idxno=2033827"
+      ],
+      [
+       "이데일리",
+       "https://m.news.nate.com/view/20261221n33537"
+      ],
+      [
+       "디지털타임스",
+       "https://www.dt.co.kr/article/12101809"
+      ]
+     ]
+    },
+    {
+     "status": "fail",
+     "start": "2024-12-11T00:00:00+09:00",
+     "when": "2024년 12월",
+     "n": 1500,
+     "nl": "참석(약)",
+     "agenda": "비상계엄 규탄 관련 안건",
+     "result": "정족수 미달로 무산",
+     "src": [
+      [
+       "한국경제TV",
+       "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612210193"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "caud",
+   "name": "중앙대학교 다빈치캠퍼스",
+   "short": "중앙대 다빈치",
+   "area": "경기 안성시",
+   "lat": 37.0027,
+   "lon": 127.2306,
+   "flag": 0,
+   "ch": null,
+   "note": null,
+   "events": [
+    {
+     "status": "held",
+     "start": "2026-12-21T17:00:00+09:00",
+     "when": "2026년 12월 21일 17:00",
+     "place": "금잔디동산",
+     "n": 546,
+     "nl": "표결 참여",
+     "q": 456,
+     "agenda": "대법원장 탄핵소추안 가결 규탄 결의",
+     "result": "가결",
+     "vote": [
+      546,
+      531
+     ],
+     "note": "장소와 정족수는 나무위키 기재 내용입니다.",
+     "src": [
+      [
+       "매일일보",
+       "https://www.m-i.kr/news/articleView.html?idxno=2033827"
+      ],
+      [
+       "나무위키 일정표",
+       "https://namu.wiki/w/2026%EB%85%84%20%EB%8C%80%ED%95%99%EA%B0%80%20%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%20%EA%B7%9C%ED%83%84%20%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dankook",
+   "name": "단국대학교 죽전캠퍼스",
+   "short": "단국대",
+   "area": "경기 용인시",
+   "lat": 37.3219,
+   "lon": 127.1268,
+   "flag": 0,
+   "ch": [
+    "dkbs_jukjeon",
+    "단국대학교 방송국 DKBS"
+   ],
+   "note": null,
+   "events": [
+    {
+     "status": "plan",
+     "start": "2026-12-22T16:00:00+09:00",
+     "when": "2026년 12월 22일 16:00",
+     "place": "죽전캠퍼스 범정관 분수대",
+     "q": 2628,
+     "agenda": "대법원장 탄핵소추 관련 안건",
+     "note": "장소와 정족수는 나무위키 기재 내용입니다.",
+     "src": [
+      [
+       "서울신문",
+       "https://www.seoul.co.kr/news/society/2026/12/21/20261221500305"
+      ],
+      [
+       "나무위키 일정표",
+       "https://namu.wiki/w/2026%EB%85%84%20%EB%8C%80%ED%95%99%EA%B0%80%20%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%20%EA%B7%9C%ED%83%84%20%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sogang",
+   "name": "서강대학교",
+   "short": "서강대",
+   "area": "서울 마포구",
+   "lat": 37.5512,
+   "lon": 126.941,
+   "flag": 0,
+   "ch": [
+    "onsgbs",
+    "서강대학교 방송국 SGBS"
+   ],
+   "note": null,
+   "events": [
+    {
+     "status": "plan",
+     "start": "2026-12-22T18:00:00+09:00",
+     "when": "2026년 12월 22일 18:00",
+     "place": "청년광장",
+     "q": 901,
+     "agenda": "대법원장 탄핵소추안 가결 규탄 결의, 후속 행동의 중앙운영위원회 위임",
+     "note": "유효 연서명 600명",
+     "src": [
+      [
+       "뉴스1",
+       "https://m.news.nate.com/view/20261221n17972"
+      ],
+      [
+       "연합뉴스 대학별 현황",
+       "https://www.koreancenter.or.kr/news/articleView.html?idxno=1457428"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ewha",
+   "name": "이화여자대학교",
+   "short": "이화여대",
+   "area": "서울 서대문구",
+   "lat": 37.5619,
+   "lon": 126.9469,
+   "flag": 0,
+   "ch": [
+    "ewhaEUBS",
+    "이화여자대학교방송국 EUBS"
+   ],
+   "note": null,
+   "events": [
+    {
+     "status": "plan",
+     "start": "2026-12-22T19:00:00+09:00",
+     "when": "2026년 12월 22일 19:00",
+     "place": "대강당",
+     "q": 1485,
+     "agenda": "탄핵소추안 가결에 대한 학생사회의 입장과 향후 대응 방향",
+     "src": [
+      [
+       "뉴스1",
+       "https://m.news.nate.com/view/20261221n17972"
+      ],
+      [
+       "연합뉴스 대학별 현황",
+       "https://www.koreancenter.or.kr/news/articleView.html?idxno=1457428"
+      ]
+     ]
+    },
+    {
+     "status": "held",
+     "start": "2024-12-13T15:30:00+09:00",
+     "when": "2024년 12월 13일 15:30",
+     "place": "ECC 야외계단",
+     "agenda": "‘해방이화 학생총회’",
+     "note": "참석 인원은 확인하지 못했습니다.",
+     "video": {
+      "id": "JtB-_aHT9_k",
+      "label": "이화여자대학교방송국 EUBS"
+     },
+     "src": [
+      [
+       "EUBS 중계 영상",
+       "https://www.youtube.com/watch?v=JtB-_aHT9_k"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uos",
+   "name": "서울시립대학교",
+   "short": "서울시립대",
+   "area": "서울 동대문구",
+   "lat": 37.5838,
+   "lon": 127.0588,
+   "flag": 0,
+   "ch": [
+    "uosjbs",
+    "서울시립대학교 방송국 JBS"
+   ],
+   "note": null,
+   "events": [
+    {
+     "status": "plan",
+     "start": "2026-12-23T10:00:00+09:00",
+     "when": "2026년 12월 23일 10:00",
+     "place": "대강당",
+     "agenda": "대법원장 탄핵소추 관련 안건",
+     "src": [
+      [
+       "경향신문",
+       "https://www.khan.co.kr/article/202612211729001/"
+      ],
+      [
+       "연합뉴스 대학별 현황",
+       "https://www.koreancenter.or.kr/news/articleView.html?idxno=1457428"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "seoultech",
+   "name": "서울과학기술대학교",
+   "short": "서울과기대",
+   "area": "서울 노원구",
+   "lat": 37.6317,
+   "lon": 127.0775,
+   "flag": 0,
+   "ch": [
+    "seoultechbroadcastingsystem",
+    "서울과학기술대학교 방송국 STBS"
+   ],
+   "note": null,
+   "events": [
+    {
+     "status": "plan",
+     "start": "2026-12-23T13:00:00+09:00",
+     "when": "2026년 12월 23일 13:00",
+     "place": "붕어방 잔디밭",
+     "q": 445,
+     "agenda": "대법원장 탄핵소추 관련 안건",
+     "note": "정족수는 나무위키 기재 내용입니다.",
+     "src": [
+      [
+       "연합뉴스 대학별 현황",
+       "https://www.koreancenter.or.kr/news/articleView.html?idxno=1457428"
+      ],
+      [
+       "나무위키 일정표",
+       "https://namu.wiki/w/2026%EB%85%84%20%EB%8C%80%ED%95%99%EA%B0%80%20%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%20%EA%B7%9C%ED%83%84%20%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C"
+      ]
+     ]
+    },
+    {
+     "status": "held",
+     "start": "2026-03-30T00:00:00+09:00",
+     "when": "2026년 3월 (영상 공개 3월 30~31일)",
+     "agenda": "STU 사업 철폐",
+     "note": "임시 학생총회. 정확한 날짜와 참석 인원은 확인하지 못했습니다.",
+     "video": {
+      "id": "SAXG39KGDx4",
+      "label": "서울과학기술대학교 방송국 STBS"
+     },
+     "src": [
+      [
+       "STBS 영상",
+       "https://www.youtube.com/watch?v=SAXG39KGDx4"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hanyang",
+   "name": "한양대학교",
+   "short": "한양대",
+   "area": "서울 성동구",
+   "lat": 37.5573,
+   "lon": 127.0453,
+   "flag": 0,
+   "ch": [
+    "hubs1960",
+    "HUBS 한양대학교 교육방송국"
+   ],
+   "note": null,
+   "events": [
+    {
+     "status": "plan",
+     "start": "2026-12-23T13:00:00+09:00",
+     "when": "2026년 12월 23일 13:00",
+     "place": "서울캠퍼스 노천극장",
+     "agenda": "대법원장 탄핵소추 관련 안건",
+     "src": [
+      [
+       "연합뉴스 대학별 현황",
+       "https://www.koreancenter.or.kr/news/articleView.html?idxno=1457428"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "skku",
+   "name": "성균관대학교",
+   "short": "성균관대",
+   "area": "서울 종로구",
+   "lat": 37.5882,
+   "lon": 126.9936,
+   "flag": 0,
+   "ch": [
+    "skku_subs1955",
+    "SUBS 성균관대학교 방송국"
+   ],
+   "note": null,
+   "events": [
+    {
+     "status": "plan",
+     "start": "2026-12-23T13:00:00+09:00",
+     "when": "2026년 12월 23일 13:00",
+     "place": "인문사회과학캠퍼스 금잔디광장",
+     "q": 1842,
+     "qn": "인문사회 1,004명과 자연과학 838명을 각각 충족해야 합니다.",
+     "agenda": "대법원장 탄핵소추 규탄 결의, 후속 행동",
+     "src": [
+      [
+       "연합뉴스 대학별 현황",
+       "https://www.koreancenter.or.kr/news/articleView.html?idxno=1457428"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "konkuk",
+   "name": "건국대학교",
+   "short": "건국대",
+   "area": "서울 광진구",
+   "lat": 37.542,
+   "lon": 127.0762,
+   "flag": 0,
+   "ch": [
+    "konkuk_ABS",
+    "ABS 건국대학교 학원방송국"
+   ],
+   "note": null,
+   "events": [
+    {
+     "status": "plan",
+     "start": "2026-12-23T14:00:00+09:00",
+     "when": "2026년 12월 23일 14:00",
+     "place": "서울캠퍼스",
+     "agenda": "대법원장 탄핵소추 규탄 결의, 후속 조치 위임",
+     "src": [
+      [
+       "일간투데이",
+       "https://www.dtoday.co.kr/news/articleView.html?idxno=812172"
+      ],
+      [
+       "경향신문",
+       "https://khan.co.kr/article/202612220737001"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "postech",
+   "name": "포항공과대학교",
+   "short": "포스텍",
+   "area": "경북 포항시",
+   "lat": 36.014,
+   "lon": 129.325,
+   "flag": 0,
+   "ch": [
+    "pbs1606",
+    "포항공과대학교 방송국 PBS"
+   ],
+   "note": null,
+   "events": [
+    {
+     "status": "plan",
+     "start": "2026-12-23T22:00:00+09:00",
+     "when": "2026년 12월 23일 22:00",
+     "place": "대강당, 온라인 병행",
+     "q": 606,
+     "agenda": "대법원장 탄핵소추 논의안, 후속 대응 위임",
+     "note": "학부생 254명이 소집에 동의 (요건 200명)",
+     "src": [
+      [
+       "트루스데일리(연합뉴스 인용)",
+       "https://www.truthdaily.co.kr/news/articleView.html?idxno=7770"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ajou",
+   "name": "아주대학교",
+   "short": "아주대",
+   "area": "경기 수원시",
+   "lat": 37.283,
+   "lon": 127.0452,
+   "flag": 0,
+   "ch": null,
+   "note": null,
+   "events": [
+    {
+     "status": "plan",
+     "start": "2026-12-23T16:00:00+09:00",
+     "when": "2026년 12월 23일 16:00",
+     "place": "노천극장",
+     "q": 1055,
+     "agenda": "대법원장 탄핵소추안 통과 규탄 결의, 후속 조치의 중앙운영위원회 위임",
+     "note": "재학생 638명이 소집 연서명에 참여",
+     "src": [
+      [
+       "뉴스1",
+       "https://www.news1.kr/local/gyeonggi/6394913"
+      ],
+      [
+       "서울신문",
+       "https://www.seoul.co.kr/news/society/2026/12/21/20261221500305"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dongguk",
+   "name": "동국대학교",
+   "short": "동국대",
+   "area": "서울 중구",
+   "lat": 37.5582,
+   "lon": 127.0001,
+   "flag": 0,
+   "ch": null,
+   "note": null,
+   "events": [
+    {
+     "status": "push",
+     "start": null,
+     "when": "일정 미정",
+     "agenda": "대법원장 탄핵소추 관련 안건",
+     "note": "소집 연서명 500명 충족, 학적 대조 후 확정 예정",
+     "src": [
+      [
+       "연합뉴스 대학별 현황",
+       "https://www.koreancenter.or.kr/news/articleView.html?idxno=1457428"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "khu",
+   "name": "경희대학교",
+   "short": "경희대",
+   "area": "서울 동대문구",
+   "lat": 37.597,
+   "lon": 127.0517,
+   "flag": 0,
+   "ch": null,
+   "note": null,
+   "events": [
+    {
+     "status": "plan",
+     "start": "2026-12-22T19:00:00+09:00",
+     "when": "2026년 12월 22일 19:00",
+     "place": "서울캠퍼스 노천극장",
+     "agenda": "대법원장 탄핵소추안 통과 규탄 결의, 후속 행동의 중앙운영위원회 위임",
+     "note": "긴급 임시 학생총회. 정회원 7분의 1 이상이 참석해야 개회합니다.",
+     "src": [
+      [
+       "뉴스1",
+       "https://www.news1.kr/society/incident-accident/6394909"
+      ],
+      [
+       "머니투데이",
+       "https://www.mt.co.kr/society/2026/12/22/2026122209153879066"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "khug",
+   "name": "경희대학교 국제캠퍼스",
+   "short": "경희대 국제",
+   "area": "경기 용인시",
+   "lat": 37.2432,
+   "lon": 127.0818,
+   "flag": 0,
+   "ch": null,
+   "note": null,
+   "events": [
+    {
+     "status": "push",
+     "start": null,
+     "when": "12월 28일 목표",
+     "agenda": "대법원장 탄핵소추안 가결 규탄 결의",
+     "note": "12월 25일 확대운영위원회에서 소집 여부를 의결할 예정이며, 개최는 확정 전입니다.",
+     "src": [
+      [
+       "뉴스1",
+       "https://m.news.nate.com/view/20261222n12147"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hufs",
+   "name": "한국외국어대학교",
+   "short": "한국외대",
+   "area": "서울 동대문구",
+   "lat": 37.5973,
+   "lon": 127.0588,
+   "flag": 0,
+   "ch": null,
+   "note": null,
+   "events": [
+    {
+     "status": "push",
+     "start": null,
+     "when": "일정 미정",
+     "agenda": "대법원장 탄핵소추 관련 안건",
+     "note": "소집 요건 충족, 일정 미확정 (나무위키 기재 내용, 언론 보도 미확인)",
+     "src": [
+      [
+       "나무위키 일정표",
+       "https://namu.wiki/w/2026%EB%85%84%20%EB%8C%80%ED%95%99%EA%B0%80%20%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%20%EA%B7%9C%ED%83%84%20%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "catholic",
+   "name": "가톨릭대학교 성심교정",
+   "short": "가톨릭대",
+   "area": "경기 부천시",
+   "lat": 37.4866,
+   "lon": 126.8016,
+   "flag": 0,
+   "ch": null,
+   "note": null,
+   "events": [
+    {
+     "status": "push",
+     "start": null,
+     "when": "일정 미정",
+     "agenda": "대법원장 탄핵소추 관련 안건",
+     "note": "소집 요건 충족, 일정 미확정 (나무위키 기재 내용, 언론 보도 미확인)",
+     "src": [
+      [
+       "나무위키 일정표",
+       "https://namu.wiki/w/2026%EB%85%84%20%EB%8C%80%ED%95%99%EA%B0%80%20%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%20%EA%B7%9C%ED%83%84%20%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hannam",
+   "name": "한남대학교",
+   "short": "한남대",
+   "area": "대전 대덕구",
+   "lat": 36.3545,
+   "lon": 127.4215,
+   "flag": 0,
+   "ch": null,
+   "note": null,
+   "events": [
+    {
+     "status": "fail",
+     "start": "2026-12-20T00:00:00+09:00",
+     "when": "2026년 12월 (20일 보도)",
+     "agenda": "대법원장 탄핵소추 관련 안건",
+     "result": "소집 요건을 채우지 못해 무산",
+     "src": [
+      [
+       "네이트 뉴스",
+       "https://m.news.nate.com/view/20261220n11732"
+      ]
+     ],
+     "approx": true
+    }
+   ]
+  },
+  {
+   "id": "dongduk",
+   "name": "동덕여자대학교",
+   "short": "동덕여대",
+   "area": "서울 성북구",
+   "lat": 37.6063,
+   "lon": 127.0418,
+   "flag": 0,
+   "ch": null,
+   "note": null,
+   "events": [
+    {
+     "status": "held",
+     "start": "2024-11-20T14:00:00+09:00",
+     "when": "2024년 11월 20일",
+     "place": "월곡캠퍼스 운동장",
+     "n": 1973,
+     "nl": "참석",
+     "q": 650,
+     "agenda": "남녀공학 전환, 총장 직선제 도입",
+     "result": "공학 전환 부결(반대 1,971, 기권 2), 총장 직선제 가결",
+     "src": [
+      [
+       "더팩트",
+       "https://news.tf.co.kr/read/life/2153392.htm"
+      ],
+      [
+       "헤럴드경제",
+       "https://heraldk.com/2024/11/20/99-9-%e2%80%98%eb%82%a8%eb%85%80%ea%b3%b5%ed%95%99-%ec%a0%84%ed%99%98%e2%80%99-%eb%b0%98%eb%8c%80-%eb%8f%99%eb%8d%95%ec%97%ac%eb%8c%80-%ec%b4%9d%ed%9a%8c%ec%84%9c-%eb%ac%b4%ec%8a%a8-%ec%9d%bc/"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "asofISO": "2026-12-22T14:10:00+09:00",
+ "log": [
+  {
+   "t": "12월 22일 14:10",
+   "x": "경희대 서울캠퍼스(22일 19:00)와 아주대(23일 16:00) 총회 확정, 강원대 소집 요건 충족, 건국대 안건을 반영하고 경희대 국제캠퍼스를 추가했습니다."
+  },
+  {
+   "t": "12월 22일 13:45",
+   "x": "총회 일정을 다시 확인했으며 바뀐 내용은 없습니다. 날짜 띠, 인원으로 그린 좌석 그림, 정족수 비교, 지난 총회 구분을 추가했습니다."
+  },
+  {
+   "t": "12월 22일 13:00",
+   "x": "고려대, 중앙대(서울·다빈치), 부산대, 연세대 결과를 반영해 처음 만들었습니다."
+  }
+ ]
+}
