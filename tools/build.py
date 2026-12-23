@@ -66,6 +66,15 @@ for x in d['schools']:
         L.append(f"<li><b>{e(x['name'])} 학생총회</b> {e(', '.join(i for i in t if i))}</li>")
 r('<div id="lists"></div>', '<div id="lists"><h3>대학별 학생총회</h3><ul class="in">' + ''.join(L) + '</ul></div>')
 r('자료를 불러오는 중입니다.', f"{e(d['asof'])} 자료 기준.")
+# 의견 투표와 댓글: tools/api.json에 서버 주소가 있을 때만 켠다
+api = json.load(open(P('tools', 'api.json'), encoding='utf-8')) if os.path.exists(P('tools', 'api.json')) else {}
+if api.get('url'):
+    r('function render(){const ok', "window.SG={get S(){return S}};\nfunction render(){const ok")
+    r("  $('back').onclick=close;", "  window.SG.cur=s.id;document.dispatchEvent(new CustomEvent('sg',{detail:s.id}));$('back').onclick=close;")
+    if not api.get('preview'): r('이 지도는 안건에 대한 찬반 의견을 담지 않습니다.', '지도 자체는 안건에 대한 찬반 입장을 두지 않습니다. 학생 의견 조사는 참여한 사람의 의견을 모은 비공식 조사이며 총회 표결과 관계가 없습니다. <a href="privacy.html">개인정보 처리방침</a>')
+    # preview가 참이면 주소 끝에 ?test를 붙인 사람에게만 보인다
+    load = 'if(location.search==="?test")' if api.get('preview') else ''
+    r('</body></html>', f'<script>window.SG_API={json.dumps(api["url"])};{load}document.body.append(Object.assign(document.createElement("script"),{{src:"vote.js"}}))</script></body></html>')
 open(P('index.html'), 'w', encoding='utf-8').write(s)
 open(P('robots.txt'), 'w').write(f'User-agent: *\nAllow: /\nDisallow: /tools/\n\nSitemap: {BASE}sitemap.xml\n')
 open(P('sitemap.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
