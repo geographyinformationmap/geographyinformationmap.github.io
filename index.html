@@ -160,7 +160,7 @@ h1{font-size:30px}.in{padding:10px 16px}#next{padding:0 16px 12px}.tools{positio
 <div id="detail" hidden></div>
 <footer>
 <h3>자료를 모은 방법</h3><p>언론 보도와 대학 방송국 중계 정보에서 확인한 총회를 실었습니다. 전국 모든 대학을 조사한 목록이 아니므로, 지도에 없는 학교는 총회를 열지 않았거나 아직 확인하지 못한 학교입니다. 나무위키에만 있는 내용은 해당 학교에 따로 적었습니다.</p>
-<h3>읽을 때 주의할 점</h3><p>참석 인원은 개의 시점, 최대치, 표결 참여처럼 집계 시점이 학교마다 다릅니다. 정족수 규정도 학교마다 달라 학교끼리 순위를 매기는 자료로 쓰기에는 알맞지 않습니다. 이 지도는 안건에 대한 찬반 의견을 담지 않습니다.</p><p>자료는 예약 작업으로 확인해 고치며 실시간 집계가 아닙니다. ‘시작 시각 지남’은 공지된 시작 시각부터 8시간 동안 자동으로 표시됩니다. 실제로 개회했는지, 끝났는지는 확인되지 않은 상태입니다.</p>
+<h3>읽을 때 주의할 점</h3><p>참석 인원은 개의 시점, 최대치, 표결 참여처럼 집계 시점이 학교마다 다릅니다. 정족수 규정도 학교마다 달라 학교끼리 순위를 매기는 자료로 쓰기에는 알맞지 않습니다. 지도 자체는 안건에 대한 찬반 입장을 두지 않습니다. 학생 의견 조사는 참여한 사람의 의견을 모은 비공식 조사이며 총회 표결과 관계가 없습니다. <a href="privacy.html">개인정보 처리방침</a></p><p>자료는 예약 작업으로 확인해 고치며 실시간 집계가 아닙니다. ‘시작 시각 지남’은 공지된 시작 시각부터 8시간 동안 자동으로 표시됩니다. 실제로 개회했는지, 끝났는지는 확인되지 않은 상태입니다.</p>
 <h3>고친 내역</h3><ul id="log"></ul>
 <p>행정경계: 통계청 2018년 경계를 단순화(southkorea-maps). 독도는 위치만 표시. 삽화: Gemini 생성 이미지.</p></footer>
 </div>
@@ -376,4 +376,4 @@ Promise.all(['events.json','korea.json'].map(u=>fetch(u).then(r=>r.json()))).the
     const on=$('card').className;D=n;S=n.schools;if(sel){sel=S.find(s=>s.id===sel.id);if(sel){detail();card();$('card').className=on}else close()}render();quorum();$('log').innerHTML=n.log.map(l=>`<li>${esc(l.t)}: ${esc(l.x)}</li>`).join('')}catch{}},300000);
   setInterval(()=>{if(sel){lead();draw()}else if(!document.activeElement?.closest('#lists,#days,#chips,#next'))render()},60000)}).catch(e=>{console.error(e);$('lead').textContent='자료를 불러오지 못했습니다. 페이지를 새로 고쳐 주세요.'});
 }
-</script><script>window.SG_API="https://sjsevxremirweuokjcyv.supabase.co/functions/v1/vote";if(location.search==="?test")document.body.append(Object.assign(document.createElement("script"),{src:"vote.js"}))</script></body></html>
+</script><script>window.SG_API="https://sjsevxremirweuokjcyv.supabase.co/functions/v1/vote";document.body.append(Object.assign(document.createElement("script"),{src:"vote.js"}))</script></body></html>
