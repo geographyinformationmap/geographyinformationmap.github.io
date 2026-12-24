@@ -75,11 +75,32 @@ main{display:grid;grid-template-columns:minmax(0,1fr) 420px;height:100vh;height:
 #spe details{margin-top:16px;border-top:1px solid var(--rule)}#spe summary{min-height:48px;display:flex;align-items:center;cursor:pointer;color:var(--gold)}#spe ol{list-style:none;margin:0;padding:0}#spe li button{display:grid;grid-template-columns:2em 8.6em minmax(0,1fr) auto;gap:8px;width:100%;min-height:44px;align-items:center;background:none;border:0;border-bottom:1px solid var(--rule);text-align:left;padding:4px 0}#spe li button:hover{background:#12444c}#spe li small{color:var(--soft)}
 @media(max-width:900px){#spcta{padding:0 16px 12px}#spread{position:fixed;height:100vh;height:100dvh}.jump .gold{display:none}.sph{padding:10px 12px 2px;height:122px;overflow:hidden}.sph h2{font-size:24px;line-height:44px}.sph h2 i{font-size:13px;padding:2px 6px;margin-left:7px;vertical-align:3px}.sph p{margin-top:0}.sph .sum{font-size:13px;line-height:1.4}.sph .who{font-size:16px;line-height:1.3}.spb{padding:6px 12px 10px;gap:2px 10px}#spp{min-width:74px}#spe{padding:4px 12px 20px}#spe li button{grid-template-columns:1.6em 7.8em minmax(0,1fr) auto}}
 </style>
+<style>
+.ic{width:20px;height:20px;flex:none}.jump .gold .ic{vertical-align:-4px;margin-right:7px}
+#spcta{display:grid;grid-template-columns:1.25fr 1fr;gap:8px}#spcta button{justify-content:flex-start;gap:9px;padding:8px 12px;line-height:1.3}
+#cal{position:absolute;inset:0;z-index:5;background:var(--sea);container-type:inline-size}
+.cdw{display:flex;height:100%}.cdl{flex:1;display:flex;flex-direction:column;position:relative}.cdr{flex:none;width:340px;overflow-y:auto;background:var(--panel);border-left:1px solid var(--rule);padding:12px 14px 24px}
+.cdh{padding:14px 16px 0;min-height:92px}.cdh h2{margin:0;font-size:36px}.cdh h2 i{white-space:nowrap;font:700 15px "IBM Plex Sans KR",sans-serif;color:var(--sea);background:var(--coral);border-radius:6px;padding:3px 8px;margin-left:10px;vertical-align:6px}.cdh h2 i.f{background:var(--gold)}.cdh p{margin:4px 0 0;font-size:17px;font-weight:700}
+#cdm{flex:1;min-height:0;position:relative}#cdsvg{position:absolute;inset:0;width:100%;height:100%;display:block}
+#cdsvg .z{stroke:var(--line);stroke-width:.5;transition:fill .25s}#cdsvg .g{fill:none;stroke:#8fc0c0;stroke-width:1.4;stroke-linejoin:round}#cdsvg .h{pointer-events:none}#cdsvg [data-r]{cursor:pointer}
+#cdsvg text{fill:var(--ink);font-size:14px;font-weight:700;text-anchor:middle;paint-order:stroke;stroke:var(--sea);stroke-width:4px;stroke-linejoin:round;pointer-events:none}#cdsvg .o{fill:#8dbab9;font-weight:500}#cdsvg .n{stroke:none;fill:var(--sea)}
+#cdsvg .b{stroke:var(--sea);stroke-width:2}#cdsvg .ln{stroke:var(--ink);stroke-width:1.2;fill:none}
+.cdk{position:absolute;right:12px;bottom:10px;margin:0;padding:8px 12px;list-style:none;display:grid;gap:3px;background:#0a3239d9;border-radius:8px;font-size:13px;color:var(--soft)}.cdk li{display:flex;align-items:center;gap:8px}.cdk i{width:20px;height:14px;border-radius:3px;flex:none}
+.cdb{display:grid;grid-template-columns:44px minmax(0,1fr) 44px 44px;align-items:center;text-align:center;font-size:19px;margin-bottom:6px}.cdb button{height:44px;font-size:24px;line-height:1}.cdb button:not(.spx){background:none;border:0;border-radius:8px}.cdb button:disabled{opacity:.25;cursor:default}.cdb .spx{font-size:22px}
+#cdg{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;text-align:center}#cdg span{font-size:13px;color:var(--soft);padding:2px 0}
+#cdg button{height:46px;padding:0;border:1px solid transparent;border-radius:8px;background:none;line-height:1.15;font-size:16px;font-weight:700}#cdg button small{display:block;font-size:13px;font-weight:500}
+#cdg button:disabled{color:#7fa3a2;font-weight:400;cursor:default}#cdg .has{background:#6b3f38}#cdg .has.f{background:#5a4f2c}#cdg .today{border-color:var(--ink)}#cdg .has:hover{filter:brightness(1.2)}#cdg [aria-pressed=true]{background:var(--ink)!important;color:var(--sea)}
+#cds .cdn{display:flex;flex-wrap:wrap;gap:2px 14px;margin:8px 0 0;font-size:13px;color:var(--soft)}#cds .cdn span{display:flex;align-items:center;gap:6px}#cds .cdn i{width:14px;height:14px;border-radius:4px;background:#6b3f38}#cds .cdn .f i{background:#5a4f2c}#cds .cdn .t i{background:none;border:1px solid var(--ink)}
+#cds h3{padding:14px 0 2px;font-size:16px;scroll-margin-top:8px}#cds h3.on{color:var(--sea);background:var(--gold);border-radius:6px;padding:4px 8px;margin-top:10px}#cds button{display:grid;grid-template-columns:3.2em minmax(0,1fr) auto;gap:8px;width:100%;min-height:46px;align-items:center;text-align:left;padding:4px 0;background:none;border:0;border-bottom:1px solid var(--rule)}#cds button:hover{background:#12444c}#cds button small{color:var(--soft);font-size:14px;text-align:right}#cds .cap{margin-top:12px;font-size:13px}
+@container(max-width:640px){.cdw{flex-direction:column}.cdr{width:100%;flex:0 0 48%;border-left:0;border-top:1px solid var(--rule);padding:4px 12px 20px;order:2}.cdh{min-height:0;padding:10px 64px 0 14px}.cdh h2{font-size:26px}.cdh h2 i{font-size:13px;padding:2px 7px;margin-left:8px;vertical-align:4px}.cdh p{font-size:15px;margin:2px 0 0}#cdsvg text{font-size:13px}
+.cdb{grid-template-columns:44px minmax(0,1fr) 44px;margin:0;font-size:17px}.cdb .spx{position:absolute;top:10px;right:12px;z-index:1;background:var(--sea)}#cdg{gap:2px 3px}#cdg button{height:40px}#cdg span{padding:0}.cdk{right:8px;bottom:6px;padding:5px 8px;font-size:12px;gap:1px}}
+@media(max-width:900px){#cal{position:fixed;height:100vh;height:100dvh;z-index:6}}
+</style>
 <main>
 <section id="map" aria-label="전국 학생총회 지도">
 <div id="stage">
 <svg id="svg" role="group" aria-label="대한민국 지도. 모든 학교는 목록에서도 열 수 있습니다."></svg>
-<div class="jump"><button class="gold" data-spread>▶ 확산 순서</button><button data-j="all">전국</button><button data-j="seoul">서울</button><button data-j="cap">수도권</button><button data-j="mid">충청</button><button data-j="west">호남</button><button data-j="east">영남</button></div>
+<div class="jump"><button class="gold" data-cal><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9.5h18M8 2.5v4M16 2.5v4M5 4.5h14a2 2 0 0 1 2 2V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6.5a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M7 13h3v3H7zM14 13h3v3h-3z" fill="currentColor"/></svg>날짜별 지역 지도 보기</button><button class="gold" data-spread>▶ 확산 순서</button><button data-j="all">전국</button><button data-j="seoul">서울</button><button data-j="cap">수도권</button><button data-j="mid">충청</button><button data-j="west">호남</button><button data-j="east">영남</button></div>
 <details id="legend"><summary id="hint"></summary><ul id="key"></ul><p>원이 클수록 참석 인원이 많습니다. 숫자 원은 가까운 학교를 묶은 것으로, 누르면 확대됩니다. 작은 점은 확대하면 이름이 나타나는 학교입니다.</p></details>
 <div class="zoom"><button id="zin" aria-label="지도 확대">+</button><button id="zout" aria-label="지도 축소">−</button></div>
 <div id="empty" hidden><p>고른 조건에 맞는 학교가 없습니다.</p><button class="btn" data-reset>조건 모두 지우기</button></div>
@@ -91,6 +112,13 @@ main{display:grid;grid-template-columns:minmax(0,1fr) 420px;height:100vh;height:
 <div id="spm"><svg id="spsvg" role="group" aria-label="총회가 열린 순서를 번호로 표시한 지도"></svg><div id="spe" hidden></div></div>
 <div class="spb"><button id="spp">재생</button><div><input id="spi" type="range" min="0" step="1" aria-label="총회 순서"><div class="spd" id="spd" aria-hidden="true"></div></div><button id="spq" aria-pressed="false">정족수</button></div>
 </div>
+<div id="cal" role="dialog" aria-label="날짜별 지역 지도" hidden><div class="cdw">
+<div class="cdl"><div class="cdh"><h2 id="cdt"></h2><p class="who" id="cdn" role="status"></p></div>
+<div id="cdm"><svg id="cdsvg" role="img"></svg></div>
+<ul class="cdk" id="cdk"></ul></div>
+<div class="cdr"><div class="cdb"><button id="cdp" aria-label="이전 달">‹</button><b id="cdy"></b><button id="cdx" aria-label="다음 달">›</button><button class="spx" id="cdc" aria-label="날짜별 지역 지도 닫기">×</button></div>
+<div id="cdg" role="group" aria-label="날짜 고르기"></div><div id="cds"></div></div>
+</div></div>
 </section>
 <style>
 aside{background:var(--panel);overflow-y:auto;border-left:1px solid var(--rule)}
@@ -138,7 +166,7 @@ h1{font-size:30px}.in{padding:10px 16px}#next{padding:0 16px 12px}.tools{positio
 .has #legend,.has .zoom{display:none}}
 </style>
 <aside>
-<header><img src="vote.webp" alt="겨울 낮 캠퍼스 잔디광장에 구역별로 앉아 흰 비표로 표결하는 학생들을 그린 삽화"><div class="in"><h1>전국 학생총회 지도</h1><p class="lead" id="lead">자료를 불러오는 중입니다.</p></div><div id="next"></div><div id="spcta"><button data-spread><span><b>확산 순서 보기</b><br><small>12월 총회가 열린 차례와 정족수 현황</small></span><b aria-hidden="true">▶</b></button></div></header>
+<header><img src="vote.webp" alt="겨울 낮 캠퍼스 잔디광장에 구역별로 앉아 흰 비표로 표결하는 학생들을 그린 삽화"><div class="in"><h1>전국 학생총회 지도</h1><p class="lead" id="lead">자료를 불러오는 중입니다.</p></div><div id="next"></div><div id="spcta"><button data-cal><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9.5h18M8 2.5v4M16 2.5v4M5 4.5h14a2 2 0 0 1 2 2V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6.5a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M7 13h3v3H7zM14 13h3v3h-3z" fill="currentColor"/></svg><b>날짜별 지역 지도 보기</b></button><button data-spread><b aria-hidden="true">▶</b><b>확산 순서 보기</b></button></div></header>
 <div id="side">
 <div id="home">
 <div class="tools"><input id="q" type="search" placeholder="학교, 지역, 장소 찾기 (초성 가능)" aria-label="학교, 지역, 장소 찾기"><div class="chips" id="chips"></div><p class="count"><span id="say" role="status"></span><button class="link" data-reset id="reset" hidden>조건 모두 지우기</button></p></div>
@@ -350,15 +378,64 @@ function spPlay(){if(SP.i>=SP.steps.length)SP.i=-1;clearInterval(SP.t);const f=(
 function spOpen(play=true){if(sel)close();SP.on=true;SP.f=document.activeElement;$('spread').hidden=false;document.body.style.overflow=mobile()?'hidden':'';history.replaceState(null,'','#spread');SP.i=0;spBuild();$('spp').focus({preventScroll:true});if(play&&!matchMedia('(prefers-reduced-motion:reduce)').matches){SP.i=-1;spPlay()}}
 function spClose(){if(!SP.on)return;spStop();SP.on=false;$('spread').hidden=true;document.body.style.overflow='';if(location.hash==='#spread')history.replaceState(null,'','#');SP.f?.focus?.({preventScroll:true})}
 $('spc').onclick=spClose;$('spp').onclick=()=>SP.t?spStop():spPlay();$('spi').oninput=()=>{spStop();spShow(+$('spi').value)};$('spq').onclick=()=>{spStop();spShow(SP.steps.length)};
-document.querySelectorAll('[data-spread]').forEach(b=>b.onclick=()=>spOpen());
+document.querySelectorAll('[data-spread]').forEach(b=>b.onclick=()=>{cdClose();spOpen()});
 $('spread').addEventListener('click',e=>{const m=e.target.closest('[data-s]');if(m){e.stopPropagation();spClose();open(S.find(s=>s.id===m.dataset.s))}});
 $('spread').addEventListener('keydown',e=>{if(e.key==='Escape'){e.stopPropagation();spClose()}else if((e.key==='Enter'||e.key===' ')&&e.target.matches?.('.mk')){e.preventDefault();e.target.dispatchEvent(new MouseEvent('click',{bubbles:true}))}});
 new ResizeObserver(()=>{if(SP.on){spLay();spShow(SP.i<0?0:SP.i,false)}}).observe($('spm'));
+// ── 날짜별 지역 지도: 달력에서 고른 하루의 총회 수를 일곱 지역의 색과 숫자로 보여 준다 ──
+const CD={on:false,d:'',m:''},RG=['서울','경기·인천','강원','충청','호남','영남','제주'],CP={11:0,23:1,31:1,32:2,25:3,29:3,33:3,34:3,24:4,35:4,36:4,21:5,22:5,26:5,37:5,38:5,39:6};
+const CL=[[6,'#ff7f61','6곳 이상'],[4,'#ffd27a','4~5곳'],[2,'#c4a962','2~3곳'],[1,'#858a63','1곳']],cdf=n=>n?CL.find(c=>n>=c[0])[1]:'var(--land)';
+const iso=d=>new Date(d.getTime()+324e5).toISOString().slice(0,10),put=(el,h)=>{if(el._h!==h){el._h=h;el.innerHTML=h}};
+// 하루에 한 학교는 한 번만 센다. 무산과 연기는 세지 않고 목록에만 적는다
+function cdData(){const m={};S.forEach(s=>s.events.forEach(e=>{if(!e.start||e.approx||e.start<THIS)return;const d=m[e.start.slice(0,10)]??={a:[],x:[]},o={s,e,c:stat(e),g:region(s.area)};
+    if(['fail','off'].includes(o.c))d.x.push(o);else if(!d.a.some(q=>q.s===s))d.a.push(o)}));
+  Object.values(m).forEach(d=>d.a.sort((a,b)=>a.e.start<b.e.start?-1:a.e.start>b.e.start?1:a.s.name.localeCompare(b.s.name,'ko')));return m}
+const cdWord=a=>{const p=a.filter(o=>o.c==='plan').length;return!p?'':p===a.length?'예정':`예정 ${p}곳 포함`};
+function cdShow(){const M=cdData(),keys=Object.keys(M).sort(),today=iso(new Date());if(!keys.length)return;
+  if(!M[CD.d]){CD.d=M[today]?today:keys.find(k=>k>today)||keys.at(-1);CD.m=CD.d.slice(0,7)}
+  const {a,x}=M[CD.d],w=cdWord(a),n=RG.map(g=>a.filter(o=>o.g===g)),top=n.map((v,i)=>[RG[i],v.length]).filter(v=>v[1]).sort((p,q)=>q[1]-p[1]);
+  put($('cdt'),`${kd(CD.d)} (${wd(CD.d)})${a.length?`<i class="${w==='예정'?'f':''}">${w==='예정'?'예정':CD.d===today?'오늘':'지난 날짜'}</i>`:''}`);
+  put($('cdn'),a.length?`${w==='예정'?'예정된 총회':'총회'} ${a.length}곳${w&&w!=='예정'?` (${w})`:''}: ${top.map(v=>v.join('\u00a0')).join(', ')}`:`무산되거나 연기된 총회 ${x.length}곳`);
+  // 달력
+  const[y,mo]=CD.m.split('-').map(Number),f=new Date(Date.UTC(y,mo-1,1)).getUTCDay(),last=new Date(Date.UTC(y,mo,0)).getUTCDate(),ms=[...new Set([...keys.map(k=>k.slice(0,7)),CD.m])].sort(),mi=ms.indexOf(CD.m);
+  $('cdy').textContent=`${y}년 ${mo}월`;$('cdp').disabled=mi<1;$('cdx').disabled=mi>=ms.length-1;$('cdp').value=ms[mi-1]||'';$('cdx').value=ms[mi+1]||'';
+  const foc=document.activeElement?.dataset?.cd;
+  put($('cdg'),[...spW].map(d=>`<span aria-hidden="true">${d}</span>`).join('')+Array.from({length:last},(_,i)=>{const k=`${CD.m}-${String(i+1).padStart(2,'0')}`,o=M[k],c=o?.a.length,p=o&&cdWord(o.a)==='예정';
+    return`<button data-cd="${k}"${i?'':` style="grid-column:${f+1}"`} class="${o?'has':''}${p?' f':''}${k===today?' today':''}"${o?` aria-pressed="${k===CD.d}"`:' disabled'} aria-label="${kd(k)} ${wd(k)}요일${k===today?', 오늘':''}, ${o?c?`${p?'예정된 ':''}총회 ${c}곳`:'무산':'총회 없음'}">${i+1}<small>${o?c?c+'곳':'무산':''}</small></button>`}).join(''));
+  if(foc)$('cdg').querySelector(`[data-cd="${foc}"]`)?.focus({preventScroll:true});
+  // 그날 학교 목록
+  const push=S.filter(s=>s.events[0]?.status==='push').length,row=o=>`<button data-s="${o.s.id}"><span>${o.e.start.slice(11,16)==='00:00'?'':o.e.start.slice(11,16)}</span><b>${esc(o.s.short)}</b><small>${ST[o.c][0]}${o.e.n&&o.c==='held'?`<br>${nf(o.e.n)}명`:''}</small></button>`;
+  put($('cds'),`<p class="cdn"><span><i></i>열린 날</span><span class="f"><i></i>예정</span><span class="t"><i></i>오늘</span></p>`+n.map((v,i)=>[v,i]).filter(v=>v[0].length).sort((p,q)=>q[0].length-p[0].length).map(([v,i])=>`<h3 data-h="${i}">${RG[i]} ${v.length}곳</h3>${v.map(row).join('')}`).join('')+(x.length?`<h3>무산·연기 ${x.length}곳</h3>${x.map(row).join('')}`:'')
+    +`<p class="cap">${D.asof} 자료 기준입니다. 무산되거나 연기된 총회는 세지 않고, 이틀에 걸쳐 연 학교는 날마다 셉니다. 보도로 확인한 학교만 있어 실제와 다를 수 있습니다.${push?` 날짜가 정해지지 않은 소집 추진 중 ${push}곳은 달력에 없습니다.`:''}</p>`);
+  cdDraw(n)}
+function cdDraw(n){const b=$('cdm').getBoundingClientRect(),w=b.width,h=b.height;if(!w||!h||!topo)return;const key=w+'x'+h;
+  if(CD.k!==key){CD.k=key;const p=CD.p=d3.geoMercator().fitExtent([[10,12],[w-10,h-12]],{type:'MultiPoint',coordinates:[[125.3,33.05],[131.95,38.65]]}),A=d3.geoPath(p),o=topo.objects.m,rg=g=>CP[g.properties.c.slice(0,2)];
+    CD.z=RG.map((_,i)=>A(topojson.merge(topo,o.geometries.filter(g=>rg(g)===i))));CD.b=A(topojson.mesh(topo,o,(a,c)=>a===c||rg(a)!==rg(c)))}
+  // 서울은 좁아서 숫자를 서해에 두고 선으로 잇는다
+  const p=CD.p,small=h<330,at=[[125.75,37.95],[127.3,37.18],[128.4,37.75],[127.25,36.45],[127,35.15],[128.65,35.85],[126.56,33.38]].map(p),se=p([126.99,37.56]),dk=p([131.8647,37.2411]),ul=p([130.86,37.5]),R=v=>(small?11:14)+Math.min(v,8)*(small?.8:1.5);
+  const plan=n.map(v=>v.length&&v.every(o=>o.c==='plan')),lab=i=>{const v=n[i].length,[x,y]=at[i],q=v?R(v):0,L=i===6?`x="${v?x+q+5:p([126.98,33.4])[0]+4}" y="${y+5}" style="text-anchor:start"`:i===1&&small?`x="${v?x-q-4:x}" y="${y+(v?9:5)}"${v?' style="text-anchor:end"':''}`:`x="${x}" y="${y+(v?q+14:5)}"`;return v?`<circle class="b" cx="${x}" cy="${y}" r="${q}" fill="#f6efdc"${i?'':` style="stroke:${cdf(v)};stroke-width:4"`}/><text class="n" x="${x}" y="${y+5.5}" style="font-size:${small?15:16+Math.min(v,8)*.8}px">${v}</text><text ${L}>${RG[i]}</text>`:`<text class="o" ${L}>${RG[i]}</text>`};
+  $('cdsvg').setAttribute('viewBox',`0 0 ${w} ${h}`);$('cdsvg').setAttribute('aria-label',`${kd(CD.d)} 지역별 총회 수: ${n.map((v,i)=>`${RG[i]} ${v.length}곳`).join(', ')}`);
+  put($('cdsvg'),`<defs><pattern id="cdq" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="3" height="8" fill="#06262c" fill-opacity=".3"/></pattern></defs>`+CD.z.map((d,i)=>`<path class="z" data-r="${i}" d="${d}" style="fill:${cdf(n[i].length)}"/>${plan[i]?`<path class="h" d="${d}" fill="url(#cdq)"/>`:''}`).join('')
+    +`<path class="g h" d="${CD.b}"/><circle cx="${dk[0]}" cy="${dk[1]}" r="3" data-r="5" style="fill:${cdf(n[5].length)};stroke:#8fc0c0"/><text class="o" x="${dk[0]-4}" y="${dk[1]+17}" style="font-size:12px">독도</text><text class="o" x="${ul[0]}" y="${ul[1]-8}" style="font-size:12px">울릉도</text>`
+    +(n[0].length?`<path class="ln" d="M${at[0]}L${se}"/><circle cx="${se[0]}" cy="${se[1]}" r="3" fill="#f6efdc"/>`:'')+RG.map((_,i)=>i||n[0].length?lab(i):'').join(''));
+  put($('cdk'),[...CL].reverse().map(c=>`<li><i style="background:${c[1]}"></i>${c[2]}</li>`).join('')+(plan.some(Boolean)?'<li><i style="background:repeating-linear-gradient(135deg,#a58f55 0 3px,#ffd27a 3px 7px)"></i>예정</li>':''))}
+const cdHash=()=>history.replaceState(null,'','#calendar='+CD.d);
+function cdOpen(d){if(sel)close();spClose();if(d){CD.d=d;CD.m=d.slice(0,7)}if(!CD.on)CD.f=document.activeElement;CD.on=true;$('cal').hidden=false;document.body.style.overflow=mobile()?'hidden':'';cdShow();CD.m=CD.d.slice(0,7);cdShow();cdHash();$('cdg').querySelector('[aria-pressed=true]')?.focus({preventScroll:true})}
+function cdClose(){if(!CD.on)return;CD.on=false;$('cal').hidden=true;document.body.style.overflow='';if(/^#calendar/.test(location.hash))history.replaceState(null,'','#');CD.f?.focus?.({preventScroll:true})}
+document.querySelectorAll('[data-cal]').forEach(b=>b.onclick=()=>{CD.d='';cdOpen()});$('cdc').onclick=cdClose;$('cdp').onclick=$('cdx').onclick=e=>{CD.m=e.currentTarget.value;cdShow()};
+$('cal').addEventListener('click',e=>{const s=e.target.closest('[data-s]'),d=e.target.closest('[data-cd]'),g=e.target.closest('[data-r]');
+  if(s){e.stopPropagation();cdClose();open(S.find(x=>x.id===s.dataset.s))}else if(d&&!d.disabled){CD.d=d.dataset.cd;cdShow();cdHash()}
+  else if(g){const a=$('cds').querySelectorAll('h3');a.forEach(h=>h.classList.toggle('on',h.dataset.h===g.dataset.r));$('cds').querySelector('h3.on')?.scrollIntoView({block:'nearest',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}});
+$('cal').addEventListener('keydown',e=>{if(e.key==='Escape'){e.stopPropagation();return cdClose()}
+  const v={ArrowLeft:-1,ArrowRight:1}[e.key];if(!v||!e.target.dataset.cd)return;const a=[...$('cdg').querySelectorAll('.has')],b=a[a.indexOf(e.target)+v];if(b){e.preventDefault();b.focus();b.click()}});
+// 옆 목록에서 학교나 날짜를 고르면 덮고 있던 화면을 닫아 지도가 보이게 한다
+document.querySelector('aside').addEventListener('click',e=>{if(e.target.closest('[data-s],[data-day],[data-live]')){cdClose();spClose()}},true);
+new ResizeObserver(()=>{if(CD.on)cdShow()}).observe($('cdm'));setInterval(()=>{if(CD.on)cdShow()},60000);
 $('key').innerHTML=['live','est','plan','wait','held','old','push','fail','none'].map(c=>`<li>${icon(c)}${ST[c][0]}</li>`).join('');$('legend').open=$('stage').clientWidth>880;
 Promise.all(['events.json','korea.json'].map(u=>fetch(u).then(r=>r.json()))).then(([d,t])=>{D=d;S=d.schools;topo=t;size();render();quorum();
   $('log').innerHTML=d.log.map(l=>`<li>${esc(l.t)}: ${esc(l.x)}</li>`).join('');
   const ro=new ResizeObserver(size);ro.observe($('stage'));
-  const route=()=>{if(location.hash==='#spread'){if(!SP.on)spOpen();return}const s=S.find(s=>s.id===location.hash.slice(1));if(s&&s!==sel){spClose();open(s)}};route();addEventListener('hashchange',route);
+  const route=()=>{const c=/^#calendar(?:=(\d{4}-\d\d-\d\d))?$/.exec(location.hash);if(c){cdOpen(c[1]||'');return}if(location.hash==='#spread'){cdClose();if(!SP.on)spOpen();return}const s=S.find(s=>s.id===location.hash.slice(1));if(s&&s!==sel){spClose();cdClose();open(s)}};route();addEventListener('hashchange',route);
   setInterval(()=>{if(sel){lead();draw()}else if(!document.activeElement?.closest('#lists,#days,#chips,#next'))render()},60000)}).catch(e=>{console.error(e);$('lead').textContent='자료를 불러오지 못했습니다. 페이지를 새로 고쳐 주세요.'});
 }
 </script></body></html>

@@ -57,7 +57,7 @@ document.addEventListener('sg',e=>{if(cur!==e.detail){pick=null;vmsg=''}cur=e.de
 document.addEventListener('input',e=>{const c=e.target.closest?.('.cm');if(c)(draft[c.dataset.b]??={}).t=e.target.value});
 document.addEventListener('click',async e=>{const t=e.target.closest('button');if(!t)return;
   if(t.dataset.g){tkClose(false);location.hash=t.dataset.g;return}
-  if('talk'in t.dataset)return tkOpen();if('spread'in t.dataset&&talk)tkClose(false);
+  if('talk'in t.dataset)return tkOpen();if(('spread'in t.dataset||'cal'in t.dataset)&&talk)tkClose(false);
   if(t.dataset.v&&t.closest('#vt')){const c=t.dataset.v,ask=()=>{pick=c;vmsg='';paint();$('vy')?.focus({preventScroll:true})};return me.school?ask():auth(cur,ask)}
   if(t.id==='vn'){pick=null;return paint()}
   if(t.id==='vy'){t.disabled=true;const c=pick,s=cur;try{const d=await call({act:'vote',school:s,c});polls=d.polls;me.voted=true}catch(x){if(x.message==='dup')me.voted=true;vmsg=why(x)}pick=null;return paint()}
