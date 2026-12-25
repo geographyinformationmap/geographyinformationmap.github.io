@@ -78,6 +78,9 @@ main{display:grid;grid-template-columns:minmax(0,1fr) 420px;height:100vh;height:
 <style>
 .ic{width:20px;height:20px;flex:none}.jump .gold .ic{vertical-align:-4px;margin-right:7px}
 #spcta{display:grid;grid-template-columns:1.25fr 1fr;gap:8px}#spcta button{justify-content:flex-start;gap:9px;padding:8px 12px;line-height:1.3}
+#spcta [data-time]{grid-column:1/-1;background:var(--gold);color:var(--sea)}#spcta [data-time]:hover{background:#ffe0a3}#spcta [hidden]{display:none}
+#cdhr{display:flex;gap:6px;overflow-x:auto;padding:8px 12px 10px;border-top:1px solid var(--rule);scrollbar-width:thin}#cdhr[hidden]{display:none}#cdhr button{flex:none;min-width:52px;min-height:46px;padding:3px 11px;border:1px solid var(--line);border-radius:8px;background:none;font-size:15px;font-weight:700;line-height:1.2;white-space:nowrap}#cdhr small{display:block;font-size:13px;font-weight:500;color:var(--soft)}#cdhr button:not([aria-pressed=true]):hover{background:#12444c}#cdhr .pl{border-color:var(--gold);color:var(--gold)}#cdhr [aria-pressed=true]{background:var(--ink);color:var(--sea);border-color:var(--ink)}#cdhr [aria-pressed=true] small{color:var(--sea)}
+#cdsvg [data-s]{cursor:pointer}#cdsvg .q{fill:transparent}#cdsvg .nw{fill:var(--coral);stroke:var(--ink);stroke-width:2.5}#cdsvg .pv{fill:var(--gold);stroke:var(--sea);stroke-width:1.5}#cdsvg .nx{fill:var(--sea);stroke:#8dbab9;stroke-width:1.5}#cdsvg .pt{font-size:13px;font-weight:500;fill:#ffe3ae}.cdk i.r{width:14px;height:14px;border-radius:50%;margin:0 3px}
 #cal{position:absolute;inset:0;z-index:5;background:var(--sea);container-type:inline-size}
 .cdw{display:flex;height:100%}.cdl{flex:1;display:flex;flex-direction:column;position:relative}.cdr{flex:none;width:340px;overflow-y:auto;background:var(--panel);border-left:1px solid var(--rule);padding:12px 14px 24px}
 .cdh{padding:14px 16px 0;min-height:92px}.cdh h2{margin:0;font-size:36px}.cdh h2 i{white-space:nowrap;font:700 15px "IBM Plex Sans KR",sans-serif;color:var(--sea);background:var(--coral);border-radius:6px;padding:3px 8px;margin-left:10px;vertical-align:6px}.cdh h2 i.f{background:var(--gold)}.cdh p{margin:4px 0 0;font-size:17px;font-weight:700}
@@ -93,7 +96,7 @@ main{display:grid;grid-template-columns:minmax(0,1fr) 420px;height:100vh;height:
 #cds .cdn{display:flex;flex-wrap:wrap;gap:2px 14px;margin:8px 0 0;font-size:13px;color:var(--soft)}#cds .cdn span{display:flex;align-items:center;gap:6px}#cds .cdn i{width:14px;height:14px;border-radius:4px;background:#6b3f38}#cds .cdn .f i{background:#5a4f2c}#cds .cdn .t i{background:none;border:1px solid var(--ink)}
 #cds h3{padding:14px 0 2px;font-size:16px;scroll-margin-top:8px}#cds h3.on{color:var(--sea);background:var(--gold);border-radius:6px;padding:4px 8px;margin-top:10px}#cds button{display:grid;grid-template-columns:3.2em minmax(0,1fr) auto;gap:8px;width:100%;min-height:46px;align-items:center;text-align:left;padding:4px 0;background:none;border:0;border-bottom:1px solid var(--rule)}#cds button:hover{background:#12444c}#cds button small{color:var(--soft);font-size:14px;text-align:right}#cds .cap{margin-top:12px;font-size:13px}
 @container(max-width:700px){.cdr{width:270px;padding:10px 8px 20px}.cdb{grid-template-columns:32px minmax(0,1fr) 32px 44px;font-size:16px}#cdg{gap:2px}#cdg button small{font-size:12px}.cdh{min-height:104px}.cdh h2{font-size:23px;white-space:nowrap}.cdh h2 i{font-size:12px;padding:2px 6px;margin-left:7px;vertical-align:3px}.cdh p{font-size:15px}}
-@container(max-width:500px){.cdw{flex-direction:column}.cdr{width:100%;flex:0 0 48%;border-left:0;border-top:1px solid var(--rule);padding:4px 12px 20px;order:2}.cdh{min-height:0;padding:10px 64px 0 14px}.cdh h2{font-size:26px}.cdh h2 i{font-size:13px;padding:2px 7px;margin-left:8px;vertical-align:4px}.cdh p{font-size:15px;margin:2px 0 0}#cdsvg text{font-size:13px}
+@container(max-width:500px){.cdw{flex-direction:column}#cdhr{padding:6px 10px 8px}.cdr{width:100%;flex:0 0 44%;border-left:0;border-top:1px solid var(--rule);padding:4px 12px 20px;order:2}.cdh{min-height:0;padding:10px 64px 0 14px}.cdh h2{font-size:26px}.cdh h2 i{font-size:13px;padding:2px 7px;margin-left:8px;vertical-align:4px}.cdh p{font-size:15px;margin:2px 0 0}#cdsvg text{font-size:13px}
 .cdb{grid-template-columns:44px minmax(0,1fr) 44px;margin:0;font-size:17px}.cdb .spx{position:absolute;top:10px;right:12px;z-index:1;background:var(--sea)}#cdg{gap:2px 3px}#cdg button{height:40px}#cdg span{padding:0}.cdk{right:8px;bottom:6px;padding:5px 8px;font-size:12px;gap:1px}}
 @media(max-width:900px){#cal{position:fixed;height:100vh;height:100dvh;z-index:6}}
 </style>
@@ -115,8 +118,8 @@ main{display:grid;grid-template-columns:minmax(0,1fr) 420px;height:100vh;height:
 </div>
 <div id="cal" role="dialog" aria-label="날짜별 지역 지도" hidden><div class="cdw">
 <div class="cdl"><div class="cdh"><h2 id="cdt"></h2><p class="who" id="cdn" role="status"></p></div>
-<div id="cdm"><svg id="cdsvg" role="img"></svg></div>
-<ul class="cdk" id="cdk"></ul></div>
+<div id="cdm"><svg id="cdsvg" role="img"></svg><ul class="cdk" id="cdk"></ul></div>
+<div id="cdhr" role="group" aria-label="보는 방법과 시각 고르기" hidden></div></div>
 <div class="cdr"><div class="cdb"><button id="cdp" aria-label="이전 달">‹</button><b id="cdy"></b><button id="cdx" aria-label="다음 달">›</button><button class="spx" id="cdc" aria-label="날짜별 지역 지도 닫기">×</button></div>
 <div id="cdg" role="group" aria-label="날짜 고르기"></div><div id="cds"></div></div>
 </div></div>
@@ -167,7 +170,7 @@ h1{font-size:30px}.in{padding:10px 16px}#next{padding:0 16px 12px}.tools{positio
 .has #legend,.has .zoom{display:none}}
 </style>
 <aside>
-<header><img src="vote.webp" alt="겨울 낮 캠퍼스 잔디광장에 구역별로 앉아 흰 비표로 표결하는 학생들을 그린 삽화"><div class="in"><h1>전국 학생총회 지도</h1><p class="lead" id="lead">자료를 불러오는 중입니다.</p></div><div id="next"></div><div id="spcta"><button data-cal><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9.5h18M8 2.5v4M16 2.5v4M5 4.5h14a2 2 0 0 1 2 2V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6.5a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M7 13h3v3H7zM14 13h3v3h-3z" fill="currentColor"/></svg><b>날짜별 지역 지도 보기</b></button><button data-spread><b aria-hidden="true">▶</b><b>확산 순서 보기</b></button></div></header>
+<header><img src="vote.webp" alt="겨울 낮 캠퍼스 잔디광장에 구역별로 앉아 흰 비표로 표결하는 학생들을 그린 삽화"><div class="in"><h1>전국 학생총회 지도</h1><p class="lead" id="lead">자료를 불러오는 중입니다.</p></div><div id="next"></div><div id="spcta"><button data-cal><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9.5h18M8 2.5v4M16 2.5v4M5 4.5h14a2 2 0 0 1 2 2V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6.5a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M7 13h3v3H7zM14 13h3v3h-3z" fill="currentColor"/></svg><b>날짜별 지역 지도 보기</b></button><button data-spread><b aria-hidden="true">▶</b><b>확산 순서 보기</b></button><button data-time hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3.5 2.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><b id="ctat"></b></button></div></header>
 <div id="side">
 <div id="home">
 <div class="tools"><input id="q" type="search" placeholder="학교, 지역, 장소 찾기 (초성 가능)" aria-label="학교, 지역, 장소 찾기"><div class="chips" id="chips"></div><p class="count"><span id="say" role="status"></span><button class="link" data-reset id="reset" hidden>조건 모두 지우기</button></p></div>
@@ -284,7 +287,7 @@ function detail(){const s=sel,[a,...past]=s.events,i=order.indexOf(s.id);
   $('detail').innerHTML=`<div class="in"><div class="nav"><button class="link" id="back">목록으로</button>${i>=0&&order.length>1?'<button class="link" data-n="-1">이전 학교</button><button class="link" data-n="1">다음 학교</button>':''}</div><h2 id="dn" tabindex="-1">${esc(s.name)}</h2><p class="lead">${esc(s.area)}${s.flag?' · 거점국립대학교':''}</p>${s.note?`<p>${esc(s.note)}</p>`:''}<div class="two">${link(kakao(s),'카카오맵에서 보기','sub')}<button class="go sub" id="copy">정보와 링크 복사</button></div></div>`+(a?`<section class="ev"><span class="tag">${icon(stat(a))}${ST[stat(a)][0]}</span>${body(s,a,1)}</section>`:'')+(past.length?`<h3>지난 총회 기록</h3>`+past.map(e=>`<details class="past"><summary>${icon(stat(e))}<span>${esc(e.when)}${e.n?`, ${nf(e.n)}명`:''}</span></summary><div class="ev">${body(s,e)}</div></details>`).join(''):'');
   $('back').onclick=close;$('detail').querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{const n=S.find(x=>x.id===order[(i+ +b.dataset.n+order.length)%order.length]);back=`#lists [data-s="${n.id}"]`;open(n)});
   $('copy').onclick=async()=>{const t=[s.name+' 학생총회',a&&`${ST[stat(a)][0]} · ${a.when}`,a?.place,a?.n&&`${nf(a.n)}명 (${a.nl})`,a?.q&&`정족수 ${nf(a.q)}명`,a?.result,`자료 기준 ${D.asof}`,URL0+'#'+s.id].filter(Boolean).join('\n');try{await navigator.clipboard.writeText(t);$('copy').textContent='복사했습니다'}catch{$('copy').textContent='복사하지 못했습니다'}}}
-function render(){const ok=S.filter(hit);
+function render(){const ok=S.filter(hit);cdCta();
   const G=[['live','진행 확인'],['est','시작 시각 지남 (개회 여부 미확인)'],['plan','개최 예정'],['wait','결과 확인 전'],['held','12월부터 개최됨'],['push','소집 추진 중'],['off','연기·취소'],['fail','무산'],['old','지난 기록만 있는 학교'],['none','총회 소식이 확인되지 않은 거점국립대']];order=[];
   $('lists').innerHTML=G.map(([g,t])=>{const a=ok.filter(s=>cur(s)===g).sort((x,y)=>{const d=new Date(x.events[0]?.start||0)-new Date(y.events[0]?.start||0);return g==='held'?-d:d});order.push(...a.map(s=>s.id));return a.length?`<h3>${t} ${a.length}</h3><ul class="list">${a.map(s=>{const e=s.events[0];return`<li><button class="row" data-s="${s.id}">${icon(g)}<span><b>${esc(s.name)}</b><small>${esc(e?e.when.replace('2026년 ',''):s.area)}</small></span><span class="big">${e?.n?nf(e.n)+`명<small>${e.nl.includes('표결')?'표결 참여':'참석'}</small>`:e?.q?nf(e.q)+'명<small>정족수</small>':''}</span></button></li>`}).join('')}</ul>`:''}).join('')||'<p class="in">고른 조건에 맞는 학교가 없습니다.</p>';
   $('chips').innerHTML=FILTERS.map(f=>`<button data-f="${f[0]}" aria-pressed="${f[0]===filter}">${f[1]}</button>`).join('');
@@ -392,11 +395,17 @@ function cdData(){const m={};S.forEach(s=>s.events.forEach(e=>{if(!e.start||e.ap
     if(['fail','off'].includes(o.c))d.x.push(o);else if(!d.a.some(q=>q.s===s))d.a.push(o)}));
   Object.values(m).forEach(d=>d.a.sort((a,b)=>a.e.start<b.e.start?-1:a.e.start>b.e.start?1:a.s.name.localeCompare(b.s.name,'ko')));return m}
 const cdWord=a=>{const p=a.filter(o=>o.c==='plan').length;return!p?'':p===a.length?'예정':`예정 ${p}곳 포함`};
+// 시간표 보기: CD.h에 고른 시각(시)이 있으면 지역 숫자 대신 학교 위치를 시작 예정 시각 순서로 켠다
+const hh=o=>o.e.start.slice(11,16)==='00:00'?null:+o.e.start.slice(11,13),hm=o=>o.e.start.slice(11,16);
 function cdShow(){const M=cdData(),keys=Object.keys(M).sort(),today=iso(new Date());if(!keys.length)return;
   if(!M[CD.d]){CD.d=M[today]?today:keys.find(k=>k>today)||keys.at(-1);CD.m=CD.d.slice(0,7)}
   const {a,x}=M[CD.d],w=cdWord(a),n=RG.map(g=>a.filter(o=>o.g===g)),top=n.map((v,i)=>[RG[i],v.length]).filter(v=>v[1]).sort((p,q)=>q[1]-p[1]);
   put($('cdt'),`${kd(CD.d)} (${wd(CD.d)})${a.length?`<i class="${w==='예정'?'f':''}">${w==='예정'?'예정':CD.d===today?'오늘':'지난 날짜'}</i>`:''}`);
   put($('cdn'),a.length?`${w==='예정'?'예정된 총회':'총회'} ${a.length}곳${w&&w!=='예정'?` (${w})`:''}: ${top.map((v,i)=>`<span style="white-space:nowrap">${v.join(' ')}${i<top.length-1?',':''}</span>`).join(' ')}`:`무산되거나 연기된 총회 ${x.length}곳`);
+  const H=CD.H=[...new Set(a.map(hh).filter(h=>h!==null))].sort((p,q)=>p-q);if(a.length<2)CD.h=null;else if(CD.h!=null&&!H.includes(CD.h))CD.h=H.length?H[0]:null;
+  CD.a=a;const h=CD.h,tm=h!=null;$('cdhr').hidden=a.length<2||!H.length;if(tm){const v=a.filter(o=>hh(o)===h),c=a.filter(o=>hh(o)!==null&&hh(o)<=h).length,pl=v.every(o=>o.c==='plan'),dn=v.every(o=>['held','live'].includes(o.c));put($('cdn'),`${h}시대에 ${v.length}곳 ${pl?'시작 예정':dn?'시작':'(예정 시각 기준)'}<br><small>${h}시대까지 모두 ${c}곳 / 이날 ${a.length}곳</small>`)}
+  const fh=document.activeElement?.dataset?.ch;put($('cdhr'),`<button data-ch="" aria-pressed="${!tm}">지역별<small>숫자 보기</small></button><button class="pl" data-ch="play">${CD.t?'❚❚ 멈춤':'▶ 재생'}<small>시간순으로</small></button>`+H.map(k=>`<button data-ch="${k}" aria-pressed="${k===h}">${k}시<small>${a.filter(o=>hh(o)===k).length}곳</small></button>`).join(''));
+  if(fh!==undefined)$('cdhr').querySelector(`[data-ch="${fh}"]`)?.focus({preventScroll:true});
   // 달력
   const[y,mo]=CD.m.split('-').map(Number),f=new Date(Date.UTC(y,mo-1,1)).getUTCDay(),last=new Date(Date.UTC(y,mo,0)).getUTCDate(),ms=[...new Set([...keys.map(k=>k.slice(0,7)),CD.m])].sort(),mi=ms.indexOf(CD.m);
   $('cdy').textContent=`${y}년 ${mo}월`;$('cdp').disabled=mi<1;$('cdx').disabled=mi>=ms.length-1;$('cdp').value=ms[mi-1]||'';$('cdx').value=ms[mi+1]||'';
@@ -406,12 +415,13 @@ function cdShow(){const M=cdData(),keys=Object.keys(M).sort(),today=iso(new Date
   if(foc)$('cdg').querySelector(`[data-cd="${foc}"]`)?.focus({preventScroll:true});
   // 그날 학교 목록
   const push=S.filter(s=>s.events[0]?.status==='push').length,row=o=>`<button data-s="${o.s.id}"><span>${o.e.start.slice(11,16)==='00:00'?'':o.e.start.slice(11,16)}</span><b>${esc(o.s.short)}</b><small>${ST[o.c][0]}${o.e.n&&o.c==='held'?`<br>${nf(o.e.n)}명`:''}</small></button>`;
-  put($('cds'),`<p class="cdn"><span><i></i>열린 날</span><span class="f"><i></i>예정</span><span class="t"><i></i>오늘</span></p>`+n.map((v,i)=>[v,i]).filter(v=>v[0].length).sort((p,q)=>q[0].length-p[0].length).map(([v,i])=>`<h3 data-h="${i}">${RG[i]} ${v.length}곳</h3>${v.map(row).join('')}`).join('')+(x.length?`<h3>무산·연기 ${x.length}곳</h3>${x.map(row).join('')}`:'')
-    +`<p class="cap">${D.asof} 자료 기준입니다. 무산되거나 연기된 총회는 세지 않고, 이틀에 걸쳐 연 학교는 날마다 셉니다. 보도로 확인한 학교만 있어 실제와 다를 수 있습니다.${push?` 날짜가 정해지지 않은 소집 추진 중 ${push}곳은 달력에 없습니다.`:''}</p>`);
+  put($('cds'),`<p class="cdn"><span><i></i>열린 날</span><span class="f"><i></i>예정</span><span class="t"><i></i>오늘</span></p>`+(tm?[...H,...(a.some(o=>hh(o)===null)?[null]:[])].map(k=>{const v=a.filter(o=>hh(o)===k);return`<h3 class="${k===h?'on':''}">${k===null?'시각 미확인':k+'시'} ${v.length}곳</h3>${v.map(row).join('')}`}).join(''):n.map((v,i)=>[v,i]).filter(v=>v[0].length).sort((p,q)=>q[0].length-p[0].length).map(([v,i])=>`<h3 data-h="${i}">${RG[i]} ${v.length}곳</h3>${v.map(row).join('')}`).join(''))+(x.length?`<h3>무산·연기 ${x.length}곳</h3>${x.map(row).join('')}`:'')
+    +`<p class="cap">${D.asof} 자료 기준입니다. ${tm?'시각은 보도로 알려진 시작 예정 시각이며, 실제 개회와 결과는 확인된 뒤에 반영되어 늦을 수 있습니다. ':''}무산되거나 연기된 총회는 세지 않고, 이틀에 걸쳐 연 학교는 날마다 셉니다. 보도로 확인한 학교만 있어 실제와 다를 수 있습니다.${push?` 날짜가 정해지지 않은 소집 추진 중 ${push}곳은 달력에 없습니다.`:''}</p>`);
   cdDraw(n)}
 function cdDraw(n){const b=$('cdm').getBoundingClientRect(),w=b.width,h=b.height;if(!w||!h||!topo)return;const key=w+'x'+h;
   if(CD.k!==key){CD.k=key;const p=CD.p=d3.geoMercator().fitExtent([[10,12],[w-10,h-12]],{type:'MultiPoint',coordinates:[[125.3,33.05],[131.95,38.65]]}),A=d3.geoPath(p),o=topo.objects.m,rg=g=>CP[g.properties.c.slice(0,2)];
     CD.z=RG.map((_,i)=>A(topojson.merge(topo,o.geometries.filter(g=>rg(g)===i))));CD.b=A(topojson.mesh(topo,o,(a,c)=>a===c||rg(a)!==rg(c)))}
+  if(CD.h!=null)return cdDots(w,h);
   // 서울은 좁아서 숫자를 서해에 두고 선으로 잇는다
   const p=CD.p,small=Math.min(h,w)<330,at=[[125.75,37.95],[127.3,37.18],[128.4,37.75],[127.25,36.45],[127,35.15],[128.65,35.85],[126.56,33.38]].map(p),se=p([126.99,37.56]),dk=p([131.8647,37.2411]),ul=p([130.86,37.5]),R=v=>(small?11:14)+Math.min(v,8)*(small?.8:1.5);
   const plan=n.map(v=>v.length&&v.every(o=>o.c==='plan')),lab=i=>{const v=n[i].length,[x,y]=at[i],q=v?R(v):0,L=i===6?`x="${v?x+q+5:p([126.98,33.4])[0]+4}" y="${y+5}" style="text-anchor:start"`:i===1&&small?`x="${v?x-q-4:x}" y="${y+(v?9:5)}"${v?' style="text-anchor:end"':''}`:`x="${x}" y="${y+(v?q+14:5)}"`;return v?`<circle class="b" cx="${x}" cy="${y}" r="${q}" fill="#f6efdc"${i?'':` style="stroke:${cdf(v)};stroke-width:4"`}/><text class="n" x="${x}" y="${y+5.5}" style="font-size:${small?15:16+Math.min(v,8)*.8}px">${v}</text><text ${L}>${RG[i]}</text>`:`<text class="o" ${L}>${RG[i]}</text>`};
@@ -420,12 +430,31 @@ function cdDraw(n){const b=$('cdm').getBoundingClientRect(),w=b.width,h=b.height
     +`<path class="g h" d="${CD.b}"/><circle cx="${dk[0]}" cy="${dk[1]}" r="3" data-r="5" style="fill:${cdf(n[5].length)};stroke:#8fc0c0"/><text class="o" x="${dk[0]-4}" y="${dk[1]+17}" style="font-size:12px">독도</text><text class="o" x="${ul[0]}" y="${ul[1]-8}" style="font-size:12px">울릉도</text>`
     +(n[0].length?`<path class="ln" d="M${at[0]}L${se}"/><circle cx="${se[0]}" cy="${se[1]}" r="3" fill="#f6efdc"/>`:'')+RG.map((_,i)=>i||n[0].length?lab(i):'').join(''));
   put($('cdk'),[...CL].reverse().map(c=>`<li><i style="background:${c[1]}"></i>${c[2]}</li>`).join('')+(plan.some(Boolean)?'<li><i style="background:repeating-linear-gradient(135deg,#a58f55 0 3px,#ffd27a 3px 7px)"></i>예정</li>':''))}
-const cdHash=()=>history.replaceState(null,'','#calendar='+CD.d);
+function cdDots(w,h){const p=CD.p,T=CD.h,dk=p([131.8647,37.2411]),ul=p([130.86,37.5]),P=CD.a.filter(o=>hh(o)!==null).map(o=>({o,k:hh(o)-T,x:p([o.s.lon,o.s.lat])[0],y:p([o.s.lon,o.s.lat])[1]})),big=Math.min(w,h)>420,c=cdDots.c??=document.createElement('canvas').getContext('2d'),bx=[],out=[];
+  P.forEach(q=>{const r=q.k?5:9;bx.push([q.x-r,q.y-r,q.x+r,q.y+r])});
+  // 이름표는 겹치지 않는 가장 가까운 자리에 놓고, 멀어지면 선으로 잇는다
+  [...P.filter(q=>!q.k),...P.filter(q=>q.k<0)].forEach(q=>{const now=!q.k,fs=now?(big?17:14):13,t=q.o.s.short+(now&&hm(q.o).slice(3)!=='00'?' '+hm(q.o):'');c.font=`700 ${fs}px "IBM Plex Sans KR"`;const tw=c.measureText(t).width+6,th=fs+5;
+    for(const d of now?[13,26,42,60,82,106]:[9])for(const[ax,ay]of[[1,0],[-1,0],[.8,-1],[.8,1],[-.8,-1],[-.8,1],[0,-1],[0,1]]){const cx=q.x+ax*d+(ax>.1?tw/2:ax<-.1?-tw/2:0),cy=q.y+ay*(d+(ax?0:th/2)),b=[cx-tw/2,cy-th/2,cx+tw/2,cy+th/2];
+      if(b[0]<4||b[1]<4||b[2]>w-4||b[3]>h-4||bx.some(z=>z[0]<b[2]&&z[2]>b[0]&&z[1]<b[3]&&z[3]>b[1]))continue;bx.push(b);
+      out.push(`${d>=26?`<path class="ln" d="M${q.x},${q.y}L${ax>.1?b[0]:ax<-.1?b[2]:cx},${cy}"/>`:''}<text class="${now?'':'pt'}" x="${cx}" y="${cy+fs*.36}" style="font-size:${fs}px">${esc(t)}</text>`);return}});
+  const dot=(q,cl,r)=>`<g data-s="${q.o.s.id}"><circle class="q" cx="${q.x}" cy="${q.y}" r="15"/><circle class="${cl}" cx="${q.x}" cy="${q.y}" r="${r}"/></g>`;
+  $('cdsvg').setAttribute('viewBox',`0 0 ${w} ${h}`);$('cdsvg').setAttribute('aria-label',`${kd(CD.d)} ${T}시대 시작: ${P.filter(q=>!q.k).map(q=>q.o.s.short+' '+hm(q.o)).join(', ')}`);
+  put($('cdsvg'),CD.z.map(d=>`<path class="z" d="${d}" style="fill:var(--land)"/>`).join('')+`<path class="g h" d="${CD.b}"/><circle cx="${dk[0]}" cy="${dk[1]}" r="3" style="fill:var(--land);stroke:#8fc0c0"/><text class="o" x="${dk[0]-4}" y="${dk[1]+17}" style="font-size:12px">독도</text><text class="o" x="${ul[0]}" y="${ul[1]-8}" style="font-size:12px">울릉도</text>`
+    +P.filter(q=>q.k>0).map(q=>dot(q,'nx',4)).join('')+P.filter(q=>q.k<0).map(q=>dot(q,'pv',5.5)).join('')+out.join('')+P.filter(q=>!q.k).map(q=>dot(q,'nw',8.5)).join(''));
+  put($('cdk'),[['var(--coral)','이 시각'],['var(--gold)','앞선 시각'],['var(--sea);box-shadow:inset 0 0 0 2px #8dbab9','이후 시각']].map(v=>`<li><i class="r" style="background:${v[0]}"></i>${v[1]}</li>`).join(''))}
+function cdStop(){clearInterval(CD.t);CD.t=0}
+function cdHour(k){CD.h=k;cdShow();cdHash();const b=$('cdhr').querySelector('[aria-pressed=true]');if(b)$('cdhr').scrollLeft=b.offsetLeft-$('cdhr').offsetLeft-$('cdhr').clientWidth/2+b.offsetWidth/2}
+function cdPlay(){if(CD.t){cdStop();return cdShow()}let i=CD.H.indexOf(CD.h);if(i===CD.H.length-1)i=-1;CD.t=setInterval(()=>{i++;if(i>=CD.H.length-1)cdStop();cdHour(CD.H[Math.min(i,CD.H.length-1)])},1500);cdHour(CD.H[++i]);if(i>=CD.H.length-1){cdStop();cdShow()}}
+// 첫 화면 단추: 오늘 이후 총회가 3곳 이상 예정된 가장 가까운 날의 시간표를 연다
+function cdCta(){const M=cdData(),t=iso(new Date()),d=Object.keys(M).sort().find(k=>k>=t&&M[k].a.filter(o=>o.c==='plan').length>=3),b=document.querySelector('[data-time]');b.hidden=!d;if(d){b.dataset.time=d;$('ctat').textContent=`${kd(d)} 총회 ${M[d].a.length}곳, 시간표로 보기`}}
+document.querySelector('[data-time]').onclick=e=>{cdOpen(e.currentTarget.dataset.time);cdHour(CD.H[0]??null)};
+const cdHash=()=>history.replaceState(null,'','#calendar='+CD.d+(CD.h!=null?'&time='+CD.h:''));
 function cdOpen(d){if(sel)close();spClose();if(d){CD.d=d;CD.m=d.slice(0,7)}if(!CD.on)CD.f=document.activeElement;CD.on=true;$('cal').hidden=false;document.body.style.overflow=mobile()?'hidden':'';cdShow();CD.m=CD.d.slice(0,7);cdShow();cdHash();$('cdg').querySelector('[aria-pressed=true]')?.focus({preventScroll:true})}
-function cdClose(){if(!CD.on)return;CD.on=false;$('cal').hidden=true;document.body.style.overflow='';if(/^#calendar/.test(location.hash))history.replaceState(null,'','#');CD.f?.focus?.({preventScroll:true})}
-document.querySelectorAll('[data-cal]').forEach(b=>b.onclick=()=>{CD.d='';cdOpen()});$('cdc').onclick=cdClose;$('cdp').onclick=$('cdx').onclick=e=>{CD.m=e.currentTarget.value;cdShow()};
-$('cal').addEventListener('click',e=>{const s=e.target.closest('[data-s]'),d=e.target.closest('[data-cd]'),g=e.target.closest('[data-r]');
-  if(s){e.stopPropagation();cdClose();open(S.find(x=>x.id===s.dataset.s))}else if(d&&!d.disabled){CD.d=d.dataset.cd;cdShow();cdHash()}
+function cdClose(){if(!CD.on)return;cdStop();CD.on=false;CD.h=null;$('cal').hidden=true;document.body.style.overflow='';if(/^#calendar/.test(location.hash))history.replaceState(null,'','#');CD.f?.focus?.({preventScroll:true})}
+document.querySelectorAll('[data-cal]').forEach(b=>b.onclick=()=>{CD.d='';CD.h=null;cdOpen()});$('cdc').onclick=cdClose;$('cdp').onclick=$('cdx').onclick=e=>{CD.m=e.currentTarget.value;cdShow()};
+$('cal').addEventListener('click',e=>{const c=e.target.closest('[data-ch]');if(c){const v=c.dataset.ch;if(v==='play')return cdPlay();cdStop();return cdHour(v===''?null:+v)}
+  const s=e.target.closest('[data-s]'),d=e.target.closest('[data-cd]'),g=e.target.closest('[data-r]');
+  if(s){e.stopPropagation();cdClose();open(S.find(x=>x.id===s.dataset.s))}else if(d&&!d.disabled){cdStop();CD.d=d.dataset.cd;cdShow();cdHash()}
   else if(g){const a=$('cds').querySelectorAll('h3');a.forEach(h=>h.classList.toggle('on',h.dataset.h===g.dataset.r));$('cds').querySelector('h3.on')?.scrollIntoView({block:'nearest',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}});
 $('cal').addEventListener('keydown',e=>{if(e.key==='Escape'){e.stopPropagation();return cdClose()}
   const v={ArrowLeft:-1,ArrowRight:1}[e.key];if(!v||!e.target.dataset.cd)return;const a=[...$('cdg').querySelectorAll('.has')],b=a[a.indexOf(e.target)+v];if(b){e.preventDefault();b.focus();b.click()}});
@@ -436,7 +465,7 @@ $('key').innerHTML=['live','est','plan','wait','held','old','push','fail','none'
 Promise.all(['events.json','korea.json'].map(u=>fetch(u).then(r=>r.json()))).then(([d,t])=>{D=d;S=d.schools;topo=t;size();render();quorum();
   $('log').innerHTML=d.log.map(l=>`<li>${esc(l.t)}: ${esc(l.x)}</li>`).join('');
   const ro=new ResizeObserver(size);ro.observe($('stage'));
-  const route=()=>{const c=/^#calendar(?:=(\d{4}-\d\d-\d\d))?$/.exec(location.hash);if(c){cdOpen(c[1]||'');return}if(location.hash==='#spread'){cdClose();if(!SP.on)spOpen();return}const s=S.find(s=>s.id===location.hash.slice(1));if(s&&s!==sel){spClose();cdClose();open(s)}};route();addEventListener('hashchange',route);
+  const route=()=>{const c=/^#calendar(?:=(\d{4}-\d\d-\d\d)(?:&time=(\d\d?))?)?$/.exec(location.hash);if(c){cdStop();CD.h=c[2]?+c[2]:null;cdOpen(c[1]||'');return}if(location.hash==='#spread'){cdClose();if(!SP.on)spOpen();return}const s=S.find(s=>s.id===location.hash.slice(1));if(s&&s!==sel){spClose();cdClose();open(s)}};route();addEventListener('hashchange',route);
   setInterval(()=>{if(sel){lead();draw()}else if(!document.activeElement?.closest('#lists,#days,#chips,#next'))render()},60000)}).catch(e=>{console.error(e);$('lead').textContent='자료를 불러오지 못했습니다. 페이지를 새로 고쳐 주세요.'});
 }
 </script></body></html>
