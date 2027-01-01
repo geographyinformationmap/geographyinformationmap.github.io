@@ -208,9 +208,11 @@ const ST={live:['진행 확인','#ff6a5e'],est:['시작 시각 지남','#ff6a5e'
 const FILTERS=[['all','전체'],['now','예정·진행'],['held','개최됨'],['push','추진 중'],['fail','무산'],['flag','거점국립대']];
 let S=[],D={},filter='all',day=null,sel=null,order=[],k=1,T=d3.zoomIdentity,W=0,H=0,proj,munis=[],PROV=[],topo,back=null,goal=null;
 const mobile=()=>innerWidth<=900;
-const stat=e=>{if(!e)return'none';if(e.status==='held')return e.start<THIS?'old':'held';if(e.status!=='plan')return e.status;const t=Date.now()-new Date(e.start);return t<0?'plan':t<288e5?'est':'wait'};
+const stat=e=>{if(!e)return'none';if(e.status==='held')return e.start<THIS?'old':'held';if(e.status!=='plan')return e.status;const t=Date.now()-new Date(e.start);return e.nt?t<864e5?'plan':'wait':t<0?'plan':t<288e5?'est':'wait'};
+// 날짜만 보도된 총회(시각 미확인)는 달력과 날짜 줄에서 그날 예정으로 센다
+const dated=e=>{const m=e?.status==='push'&&/^(\d{4})년 (\d+)월 (\d+)일 예정 \(시각 미확인\)$/.exec(e.when||'');return m?{...e,status:'plan',nt:1,start:`${m[1]}-${m[2].padStart(2,'0')}-${m[3].padStart(2,'0')}T00:00:00+09:00`}:e};
 const cur=s=>stat(s.events[0]);
-const dayOf=s=>{const e=s.events[0];return!e?null:e.start&&!e.approx?(e.start>=THIS?e.start.slice(0,10):null):e.status==='push'?'tbd':null};
+const dayOf=s=>{const e=dated(s.events[0]);return!e?null:e.start&&!e.approx?(e.start>=THIS?e.start.slice(0,10):null):e.status==='push'?'tbd':null};
 const CHO='ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ',cho=s=>[...s].map(c=>{const n=c.charCodeAt(0)-44032;return n>=0&&n<11172?CHO[Math.floor(n/588)]:c}).join('');
 const text=s=>s._t||(s._t=[s.name,s.short,s.area,...s.events.flatMap(e=>[e.place,e.agenda])].join(' ').replace(/\s/g,'').toLowerCase());
 const query=()=>$('q').value.trim().replace(/\s/g,'').toLowerCase();
@@ -404,7 +406,7 @@ const CD={on:false,d:'',m:''},RG=['서울','경기·인천','강원','충청','�
 const CL=[[6,'#ff7f61','6곳 이상'],[4,'#ffd27a','4~5곳'],[2,'#c4a962','2~3곳'],[1,'#858a63','1곳']],cdf=n=>n?CL.find(c=>n>=c[0])[1]:'var(--land)';
 const iso=d=>new Date(d.getTime()+324e5).toISOString().slice(0,10),put=(el,h)=>{if(el._h!==h){el._h=h;el.innerHTML=h}};
 // 하루에 한 학교는 한 번만 센다. 무산과 연기는 세지 않고 목록에만 적는다
-function cdData(){const m={};S.forEach(s=>s.events.forEach(e=>{if(!e.start||e.approx||e.start<THIS)return;const d=m[e.start.slice(0,10)]??={a:[],x:[]},o={s,e,c:stat(e),g:region(s.area)};
+function cdData(){const m={};S.forEach(s=>s.events.map(dated).forEach(e=>{if(!e.start||e.approx||e.start<THIS)return;const d=m[e.start.slice(0,10)]??={a:[],x:[]},o={s,e,c:stat(e),g:region(s.area)};
     if(['fail','off'].includes(o.c))d.x.push(o);else if(!d.a.some(q=>q.s===s))d.a.push(o)}));
   Object.values(m).forEach(d=>d.a.sort((a,b)=>a.e.start<b.e.start?-1:a.e.start>b.e.start?1:a.s.name.localeCompare(b.s.name,'ko')));return m}
 const cdWord=a=>{const p=a.filter(o=>o.c==='plan').length;return!p?'':p===a.length?'예정':`예정 ${p}곳 포함`};
@@ -437,12 +439,12 @@ function cdShow(){const M=cdData(),keys=Object.keys(M).sort(),today=iso(new Date
     return`<button data-cd="${k}"${i?'':` style="grid-column:${f+1}"`} class="${o?'has':''}${p?' f':''}${k===today?' today':''}"${o?` aria-pressed="${k===CD.d}"`:' disabled'} aria-label="${kd(k)} ${wd(k)}요일${k===today?', 오늘':''}, ${o?c?`${p?'예정된 ':''}총회 ${c}곳`:'무산':'총회 없음'}">${i+1}<small>${o?c?c+'곳':'무산':''}</small></button>`}).join(''));
   if(foc)$('cdg').querySelector(`[data-cd="${foc}"]`)?.focus({preventScroll:true});
   // 그날 학교 목록
-  const push=S.filter(s=>s.events[0]?.status==='push').length,row=o=>`<button data-s="${o.s.id}"><span>${o.e.start.slice(11,16)==='00:00'?'':o.e.start.slice(11,16)}</span><b>${esc(o.s.short)}</b><small>${ST[o.c][0]}${o.e.n&&o.c==='held'?`<br>${nf(o.e.n)}명`:''}</small></button>`;
+  const push=S.filter(s=>dayOf(s)==='tbd').length,nt=a.filter(o=>o.e.nt).length,row=o=>`<button data-s="${o.s.id}"><span>${o.e.start.slice(11,16)==='00:00'?'':o.e.start.slice(11,16)}</span><b>${esc(o.s.short)}</b><small>${ST[o.c][0]}${o.e.n&&o.c==='held'?`<br>${nf(o.e.n)}명`:''}</small></button>`;
   const fr=o=>(o.e.qn||'').match(/\d+분의 1|\d+%/)?.[0],rowq=o=>`<button data-s="${o.s.id}"><span>${hh(o)===null?'':hm(o)}</span><b>${esc(o.s.short)}</b><small>${o.e.q?`정족수 ${nf(o.e.q)}명<br>${o.e.n?`${/표결/.test(o.e.nl)?'표결':'참석'} ${nf(o.e.n)}명`:fr(o)?`기준 ${fr(o)}`:ST[o.c][0]}`:'정족수 미확인'}</small></button>`;
   const rowr=o=>`<button data-s="${o.s.id}"><span>${sm?cdMd(o):hh(o)===null?'':hm(o)}</span><b>${esc(o.s.short)}</b><small>${o.e.n?`${/표결/.test(o.e.nl)?'표결':'참석'} ${nf(o.e.n)}명<br>`:''}${o.e.q?`정족수 ${nf(o.e.q)}명`:o.e.n?'':'정족수 미확인'}</small></button>`;
   const rowp=o=>`<button data-s="${o.s.id}"><span>${cdMd(o)}</span><b>${esc(o.s.short)}</b><small>${pn(o)?`${nf(pn(o))}명<br>`:''}${o.e.q?`정족수 ${nf(o.e.q)}명`:'정족수 미확인'}</small></button>`;
   put($('cds'),`<p class="cdn"><span><i></i>열린 날</span><span class="f"><i></i>예정</span><span class="t"><i></i>오늘</span></p>`+(pm?[[pa,'인원 보도'],[pz,'인원 미보도']].filter(v=>v[0].length).map(([v,t])=>`<h3>${t} ${v.length}곳</h3>${[...v].sort((p,q)=>p.e.start<q.e.start?-1:1).map(rowp).join('')}`).join(''):rm?['m','f','w','b','o'].map(k=>[k,sn(k)]).filter(v=>v[1].length).map(([k,v])=>`<h3>${RS[k]} ${v.length}곳</h3>${v.map(rowr).join('')}`).join(''):qm?[[Q,'정족수 보도'],[a.filter(o=>!o.e.q),'정족수 미확인']].filter(v=>v[0].length).map(([v,t])=>`<h3>${t} ${v.length}곳</h3>${v.map(rowq).join('')}`).join(''):tm?[...H,...(a.some(o=>hh(o)===null)?[null]:[])].map(k=>{const v=a.filter(o=>hh(o)===k);return`<h3 class="${k===h?'on':''}">${k===null?'시각 미확인':k+'시'} ${v.length}곳</h3>${v.map(row).join('')}`}).join(''):n.map((v,i)=>[v,i]).filter(v=>v[0].length).sort((p,q)=>q[0].length-p[0].length).map(([v,i])=>`<h3 data-h="${i}">${RG[i]} ${v.length}곳</h3>${v.map(row).join('')}`).join(''))+(x.length&&!rm&&!pm?`<h3>무산·연기 ${x.length}곳</h3>${x.map(row).join('')}`:'')
-    +`<p class="cap">${D.asof} 자료 기준입니다. ${pm?'학교마다 보도된 참석 인원과 표결 참여 인원 가운데 가장 큰 값을 한 번만 더했습니다. 세는 시점과 방법이 학교마다 달라 크기를 견주는 값이 아니고, 안건에 대한 찬성이나 반대를 뜻하지 않습니다. 무산된 총회에 모인 인원도 들어 있습니다. ':tm?'시각은 보도로 알려진 시작 예정 시각이며, 실제 개회와 결과는 확인된 뒤에 반영되어 늦을 수 있습니다. ':qm?'정족수는 총회가 열리기 위해 모여야 하는 최소 인원이고, 학교마다 정하는 기준이 달라 크기를 견주는 값이 아닙니다. 보도된 학교만 더했습니다. ':rm?'충족은 정족수를 채웠다고 보도된 곳이고 안건의 가결을 뜻하지 않습니다. 무산은 무산됐다고 보도된 곳만 셉니다. 보도가 늦으면 확인 중으로 남습니다. ':''}${pm?'':sm?'한 학교는 한 번만 셉니다. 한 번이라도 정족수를 채웠으면 충족이고, 아니면 가장 최근 총회의 상태입니다. ':`${rm?'':'무산되거나 연기된 총회는 세지 않고, '}이틀에 걸쳐 연 학교는 날마다 셉니다. `}보도로 확인한 학교만 있어 실제와 다를 수 있습니다.${push?` 날짜나 시각이 확인되지 않은 ${push}곳은 달력에 없습니다.`:''}</p>`);
+    +`<p class="cap">${D.asof} 자료 기준입니다. ${pm?'학교마다 보도된 참석 인원과 표결 참여 인원 가운데 가장 큰 값을 한 번만 더했습니다. 세는 시점과 방법이 학교마다 달라 크기를 견주는 값이 아니고, 안건에 대한 찬성이나 반대를 뜻하지 않습니다. 무산된 총회에 모인 인원도 들어 있습니다. ':tm?'시각은 보도로 알려진 시작 예정 시각이며, 실제 개회와 결과는 확인된 뒤에 반영되어 늦을 수 있습니다. ':qm?'정족수는 총회가 열리기 위해 모여야 하는 최소 인원이고, 학교마다 정하는 기준이 달라 크기를 견주는 값이 아닙니다. 보도된 학교만 더했습니다. ':rm?'충족은 정족수를 채웠다고 보도된 곳이고 안건의 가결을 뜻하지 않습니다. 무산은 무산됐다고 보도된 곳만 셉니다. 보도가 늦으면 확인 중으로 남습니다. ':''}${pm?'':sm?'한 학교는 한 번만 셉니다. 한 번이라도 정족수를 채웠으면 충족이고, 아니면 가장 최근 총회의 상태입니다. ':`${rm?'':'무산되거나 연기된 총회는 세지 않고, '}이틀에 걸쳐 연 학교는 날마다 셉니다. `}보도로 확인한 학교만 있어 실제와 다를 수 있습니다.${nt&&!cu?` 이날 ${nt}곳은 시작 시각이 보도되지 않아 날짜로만 셌습니다.`:''}${push?` 날짜가 확인되지 않은 ${push}곳은 달력에 없습니다.`:''}</p>`);
   cdDraw(n)}
 function cdDraw(n){const b=$('cdm').getBoundingClientRect(),w=b.width,h=b.height;if(!w||!h||!topo)return;const key=w+'x'+h;
   if(CD.k!==key){CD.k=key;const p=CD.p=d3.geoMercator().fitExtent([[10,12],[w-10,h-12]],{type:'MultiPoint',coordinates:[[125.3,33.05],[131.95,38.65]]}),A=d3.geoPath(p),o=topo.objects.m,rg=g=>CP[g.properties.c.slice(0,2)];
@@ -498,7 +500,7 @@ function cdPlay(){if(CD.t){cdStop();return cdShow()}
   if(CD.h==='s'||CD.h==='p'){const K=Object.keys(cdData()).filter(k=>k<=CD.d).sort();let j=0;const go=()=>{CD.d=K[j];CD.m=CD.d.slice(0,7);if(++j>=K.length)cdStop();cdShow();cdHash()};CD.t=setInterval(go,1000);return go()}
   let i=CD.H.indexOf(CD.h);if(i===CD.H.length-1)i=-1;CD.t=setInterval(()=>{i++;if(i>=CD.H.length-1)cdStop();cdHour(CD.H[Math.min(i,CD.H.length-1)])},1500);cdHour(CD.H[++i]);if(i>=CD.H.length-1){cdStop();cdShow()}}
 // 첫 화면 단추: 오늘 이후 총회가 3곳 이상 예정된 가장 가까운 날의 시간표를 연다
-function cdCta(){const M=cdData(),t=iso(new Date()),d=Object.keys(M).sort().find(k=>k>=t&&M[k].a.filter(o=>o.c==='plan').length>=3),b=document.querySelector('[data-time]');b.hidden=!d;if(d){b.dataset.time=d;$('ctat').textContent=`${kd(d)} 총회 ${M[d].a.length}곳, 시간표로 보기`}}
+function cdCta(){const M=cdData(),t=iso(new Date()),d=Object.keys(M).sort().find(k=>k>=t&&M[k].a.filter(o=>o.c==='plan'&&!o.e.nt).length>=3),b=document.querySelector('[data-time]');b.hidden=!d;if(d){b.dataset.time=d;$('ctat').textContent=`${kd(d)} 총회 ${M[d].a.length}곳, 시간표로 보기`}}
 document.querySelector('[data-time]').onclick=e=>{cdOpen(e.currentTarget.dataset.time);cdHour(CD.H[0]??null)};
 const cdHash=()=>history.replaceState(null,'','#calendar='+CD.d+(CD.h==='q'?'&quorum':CD.h==='r'?'&result':CD.h==='s'?'&total':CD.h==='p'?'&people':CD.h!=null?'&time='+CD.h:''));
 function cdOpen(d){if(sel)close();spClose();if(d){CD.d=d;CD.m=d.slice(0,7)}if(!CD.on)CD.f=document.activeElement;CD.on=true;$('cal').hidden=false;document.body.style.overflow=mobile()?'hidden':'';cdShow();CD.m=CD.d.slice(0,7);cdShow();cdHash();$('cdg').querySelector('[aria-pressed=true]')?.focus({preventScroll:true})}
